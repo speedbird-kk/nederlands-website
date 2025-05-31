@@ -1,0 +1,33 @@
+{
+    "en": {
+        "head_title": "Home",
+
+        "title": "Welcome!",
+        "intro": "You are at the right place to learn Dutch !",
+        "nav_home": "Home",
+        "nav_vocab": "Vocabulary",
+        "nav_quiz": "Quiz",
+        "lang_toggle": "Français",
+        "lang_icon": "francais.png",
+
+        "contents_title": "Table of Contents",
+        "content_1": "Greetings",
+        "content_2": "Numbers"
+    },
+
+    "fr": {
+        "head_title": "Accueil",
+
+        "title": "Bienvenue !",
+        "intro": "Vous êtes au bon endroit pour apprendre le Néerlandais",
+        "nav_home": "Accueil",
+        "nav_vocab": "Vocabulaire",
+        "nav_quiz": "Quiz",
+        "lang_toggle": "English",
+        "lang_icon": "english.png",
+
+        "contents_title": "Table des Matières",
+        "content_1": "Salutations",
+        "content_2": "Nombres"
+    }
+}
