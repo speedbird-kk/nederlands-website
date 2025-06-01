@@ -1,0 +1,17 @@
+{
+    "en": {
+        "nav_home": "Home",
+        "nav_vocab": "Vocabulary",
+        "nav_grammar": "Grammar",
+        "lang_toggle": "Français",
+        "lang_icon": "francais.png"
+    },
+
+    "fr": {
+        "nav_home": "Accueil",
+        "nav_vocab": "Vocabulaire",
+        "nav_grammar": "Grammaire",
+        "lang_toggle": "English",
+        "lang_icon": "english.png"
+    }
+}
