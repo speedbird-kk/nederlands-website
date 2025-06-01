@@ -6,7 +6,7 @@
         "intro": "You are at the right place to learn Dutch !",
         "nav_home": "Home",
         "nav_vocab": "Vocabulary",
-        "nav_quiz": "Quiz",
+        "nav_grammar": "Grammar",
         "lang_toggle": "Français",
         "lang_icon": "francais.png",
 
@@ -22,7 +22,7 @@
         "intro": "Vous êtes au bon endroit pour apprendre le Néerlandais",
         "nav_home": "Accueil",
         "nav_vocab": "Vocabulaire",
-        "nav_quiz": "Quiz",
+        "nav_grammar": "Grammaire",
         "lang_toggle": "English",
         "lang_icon": "english.png",
 
