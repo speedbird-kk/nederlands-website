@@ -1,0 +1,23 @@
+{
+    "en": {
+        "head_title": "Vocabulary",
+
+        "title": "Vocabulary",
+        "intro": "Click on one of the topics below to start learning new words!",
+        
+        "contents_title": "Table of Contents",
+        "content_1": "Greetings",
+        "content_2": "Numbers"
+    },
+
+    "fr": {
+        "head_title": "Vocabulaire",
+
+        "title": "Vocabulaire",
+        "intro": "Cliquez sur un sujet ci-dessous pour commencer à apprendre de nouveaux mots !",
+
+        "contents_title": "Table des Matières",
+        "content_1": "Salutations",
+        "content_2": "Nombres"
+    }
+}
