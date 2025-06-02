@@ -1,13 +1,21 @@
 // Set default language
 let currentLang = localStorage.getItem('lang') || 'en';
 
+// Determine correct paths based on page depth
+const page = window.location.pathname.split('/').pop().replace('.html', '') || 'index';
+const isTopic = window.location.pathname.includes('/topics/');
+
+const navbarPath = isTopic ? '../navbar.html' : 'navbar.html';
+const navbarjsonPath = isTopic ? '../data/navbar.json' : 'data/navbar.json';
+const pagejsonPath = isTopic ? `../data/${page}.json` : `data/${page}.json`;
+
+
 // Get translations from json file
 function setLanguage(lang) {
-    const page = window.location.pathname.split('/').pop().replace('.html', '') || 'index';
-
+    
     Promise.all([
-        fetch(`${page}.json`).then(response => response.json()),
-        fetch('navbar.json').then(response => response.json())
+        fetch(pagejsonPath).then(response => response.json()),
+        fetch(navbarjsonPath).then(response => response.json())
     ])
     .then(([pageData, navbarData]) => {
         const translations = {
@@ -29,7 +37,8 @@ function setLanguage(lang) {
                 transSpan.textContent = translations[id];
             } else if (element.tagName === "IMG" || icon) {
                 const img = icon || element;
-                img.src = `images/${translations[id]}`;
+                const imgsrcPath = isTopic ? `../images/${translations[id]}` : `images/${translations[id]}`;
+                img.src = imgsrcPath;
                 img.alt = translations[id];
             } else {
                 element.textContent = translations[id];
@@ -40,9 +49,8 @@ function setLanguage(lang) {
     });
 }
 
-
 // Load navbar.html into #navbar
-fetch('navbar.html')
+fetch(navbarPath)
     .then(response => response.text())
     .then(html => {
         document.getElementById('navbar').innerHTML = html;
@@ -56,14 +64,22 @@ fetch('navbar.html')
             setLanguage(currentLang);
         });
 
+        const pagemapPath = isTopic ? '../data/pagemap.json' : 'data/pagemap.json';
+
         // Ensure current page highlighted
-        const currentPage = window.location.pathname.split('/').pop().replace('.html', '') || 'index';
-        const links = document.querySelectorAll('.nav-bar a');
-        links.forEach(link => {
-            if (link.dataset.page === currentPage) {
-                link.classList.add('active');
-            }
-        });
+        fetch(pagemapPath)
+            .then(response => response.json())
+            .then(pageMap => {
+                const currentPage = window.location.pathname.split('/').pop().replace('.html', '') || 'index';
+                const navId = pageMap[currentPage];
+
+                if (navId) {
+                    const activeLink = document.getElementById(navId);
+                    if (activeLink) {
+                        activeLink.classList.add('active');
+                    }
+                }
+            });
 
         setLanguage(currentLang);
     });

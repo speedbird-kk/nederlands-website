@@ -1,0 +1,8 @@
+{
+    "index": "nav_home",
+    "vocabulary": "nav_vocab",
+    "grammar": "nav_grammar",
+
+    "numbers": "nav_vocab",
+    "greetings": "nav_vocab"
+}

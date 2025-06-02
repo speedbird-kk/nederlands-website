@@ -2,11 +2,15 @@
   "rewrites": [
     { "source": "/", "destination": "/index.html" },
     { "source": "/vocabulary", "destination": "/vocabulary.html" },
-    { "source": "/grammar", "destination": "/grammar.html" }
+    { "source": "/grammar", "destination": "/grammar.html" },
+    { "source": "/greetings", "destination": "/greetings.html"},
+    { "source": "/numbers", "destination": "/numbers.html"}
   ],
   "redirects": [
     { "source": "/index.html", "destination": "/", "permanent": true },
     { "source": "/vocabulary.html", "destination": "/vocabulary", "permanent": true },
-    { "source": "/grammar.html", "destination": "/grammar", "permanent": true }
+    { "source": "/grammar.html", "destination": "/grammar", "permanent": true },
+    { "source": "/greetings.html", "destination": "/greetings", "permanent": true },
+    { "source": "/numbers.html", "destination": "/numbers", "permanent": true }
   ]
 }
