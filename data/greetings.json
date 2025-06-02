@@ -1,9 +1,73 @@
 {
     "en": {
-        "head_title": "Greetings"
+        "head_title": "Greetings",
+
+        "title": "Greetings in Dutch",
+        "intro": "Here are some popular words and phrases you can use to greet someone in Dutch!",
+
+        "dutch": "Dutch",
+        "lang": "English",
+        "hello": "Hello",
+        "morning": "Good morning",
+        "afternoon": "Good afternoon",
+        "evening": "Good evening",
+        "hi": "Hi",
+        "bye": "Bye",
+        "see_you": "See you later",
+
+        "desc_1": "To ask somebody \"How are you ?\" you can say:",
+        "desc_2": "which literally translates to:",
+
+        "how": "How ",
+        "goes": "goes ",
+        "it": "it ",
+        "with": "with ",
+        "you": "you?",
+
+        "desc_3": "To respond, you can say:",
+
+        "dutch_2": "Dutch",
+        "lang_2": "English",
+        "good": "Good",
+        "fine": "Fine",
+        "not": "Not so good",
+        "bad": "Bad",
+        "and": "And you?"
     },
 
     "fr": {
-        "head_title": "Salutations"
+        "head_title": "Salutations",
+
+        "title": "Salutations en Néerlandais",
+        "intro": "Voici quelques mots et expressions couramment utilisés pour saluer quelqu'un en Néerlandais !",
+
+        "dutch": "Néerlandais",
+        "lang": "Français",
+        "hello": "Bonjour / Salut",
+        "morning": "Bonjour",
+        "afternoon": "Bon après-midi",
+        "evening": "Bonsoir",
+        "hi": "Salut",
+        "bye": "Salut / Ciao",
+        "see_you": "Au revoir",
+
+        "desc_1": "Pour demander à quelqu'un \"Comment vas-tu ?\", vous pouvez dire:",
+        "desc_2": "qui se traduit littéralement par:",
+
+        "how": "Comment ",
+        "goes": "va-",
+        "it": "t-il ",
+        "with": "avec ",
+        "you": "toi ?",
+
+        "desc_3": "Pour répondre, vous pouvez dire:",
+
+        "dutch_2": "Néerlandais",
+        "lang_2": "Français",
+        "good": "Bien",
+        "fine": "Très bien",
+        "not": "Pas très bien",
+        "bad": "Mal",
+        "and": "Et toi ?"
     }
 }

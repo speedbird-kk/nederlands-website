@@ -56,3 +56,60 @@ body {
     height: 20px;
     width: 20px;
 }
+
+.translation-table {
+    border-collapse: collapse;
+    margin: 30px auto;
+}
+
+.translation-table th, .translation-table td {
+    border: 1px solid black;
+    width: 300px;
+    padding: 10px;
+}
+
+.translation-table th {
+    text-align: center;
+}
+
+.translation-table td {
+    text-align: left;
+}
+
+.focus {
+    margin-left: 2rem;
+    font-size: 1.2em;
+    font-weight: 500;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+    max-width: 100%;
+}
+
+.word-for-word {
+    border-collapse: separate;
+    border-spacing: 5px 5px;
+    margin-left: 2rem;
+    text-align: center;
+}
+
+.noun {
+    background-color: lightblue;
+}
+
+.verb {
+    background-color: lightgreen;
+}
+
+.adjective {
+    background-color: lightgoldenrodyellow;
+}
+
+.preposition {
+    background-color:lightpink
+}
+
+.question-word {
+    background-color: lightgray
+}
