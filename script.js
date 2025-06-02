@@ -3,7 +3,7 @@ let currentLang = localStorage.getItem('lang') || 'en';
 
 // Get translations from json file
 function setLanguage(lang) {
-    const page = window.location.pathname.split('/').pop().replace('.html', '');
+    const page = window.location.pathname.split('/').pop().replace('.html', '') || 'index';
 
     Promise.all([
         fetch(`${page}.json`).then(response => response.json()),
@@ -57,7 +57,7 @@ fetch('navbar.html')
         });
 
         // Ensure current page highlighted
-        const currentPage = window.location.pathname.split('/').pop().replace('.html', '');
+        const currentPage = window.location.pathname.split('/').pop().replace('.html', '') || 'index';
         const links = document.querySelectorAll('.nav-bar a');
         links.forEach(link => {
             if (link.dataset.page === currentPage) {
