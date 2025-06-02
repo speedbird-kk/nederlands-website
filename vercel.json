@@ -3,5 +3,10 @@
     { "source": "/", "destination": "/index.html" },
     { "source": "/vocabulary", "destination": "/vocabulary.html" },
     { "source": "/grammar", "destination": "/grammar.html" }
+  ],
+  "redirects": [
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/vocabulary.html", "destination": "/vocabulary", "permanent": true },
+    { "source": "/grammar.html", "destination": "/grammar", "permanent": true }
   ]
 }
