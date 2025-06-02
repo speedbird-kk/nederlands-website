@@ -55,6 +55,15 @@ fetch(navbarPath)
     .then(html => {
         document.getElementById('navbar').innerHTML = html;
 
+        // Insert correct paths to href of navbar list items
+        const links = document.querySelectorAll('.nav-bar a[data-page]');
+        links.forEach(link => {
+            const navPage = link.getAttribute('data-page');
+            const resolvedPath = isTopic ? `../${navPage}` : navPage;
+
+            link.setAttribute('href', resolvedPath);
+        });
+
         // Language toggle listener once the navigation bar is loaded
         const toggle = document.getElementById('lang_toggle');
         toggle.addEventListener('click', (e) => {
