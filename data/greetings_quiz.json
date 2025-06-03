@@ -1,15 +1,15 @@
 {
     "inputQuiz": [
         {
-            "image": "../images/morning.png",
+            "image": "../../images/morning.png",
             "answer": "Goedemorgen"
         },
         {
-            "image": "../images/afternoon.png",
+            "image": "../../images/afternoon.png",
             "answer": "Goedemiddag"
         },
         {
-            "image": "../images/evening.png",
+            "image": "../../images/evening.png",
             "answer": "Goedenavond"
         }
     ],

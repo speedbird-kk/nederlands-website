@@ -5,19 +5,18 @@ function normaliseAnswer(str) {
     return str.toLowerCase().replace(/[.,!?]/g, '').trim();
 }
 
-let quizLabels = {};
-
 // Get quiz labels
-fetch('../data/quiz_labels.json')
+window.quizLabelsReady = fetch('../../data/quiz_labels.json')
     .then(response => response.json())
     .then(data => {
-        quizLabels = data;
+        window.quizLabels = data;
     });
 
 // Simple input quiz
-export function runInputQuiz(containerId, quizData) {
+window.renderInputQuiz = function(containerId, quizData, currentLang) {
     const container = document.getElementById(containerId);
     if (!container) return;
+    container.innerHTML = '';
 
     quizData.forEach((question) => {
         const div = document.createElement('div');
@@ -42,7 +41,7 @@ export function runInputQuiz(containerId, quizData) {
         input.dataset.answer = question.answer;
 
         const checkButton = document.createElement('button');
-        checkButton.textContent = quizLabels[currentLang].check;
+        checkButton.textContent = window.quizLabels?.[currentLang]?.check || 'Check';
 
         const feedback = document.createElement('span');
 
@@ -51,8 +50,8 @@ export function runInputQuiz(containerId, quizData) {
             const correctAnswer = normaliseAnswer(input.dataset.answer);
             feedback.textContent =
                 userInput === correctAnswer
-                    ? labels[currentLang].correctAnswer
-                    : labels[currentLang].wrong
+                    ? window.quizLabels?.[currentLang]?.correct || 'Correct!'
+                    : window.quizLabels?.[currentLang]?.wrong || 'Try again!';
         });
 
         div.append(input, checkButton, feedback);

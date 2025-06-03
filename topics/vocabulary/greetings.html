@@ -122,19 +122,19 @@
       <a class="next-button" id="next_topic_btn"></a>
     </div>
 
-    <!--add next topic button and return to vocab page button-->
-
+    <script src="../../scripts/quiz.js" defer></script>
     <script src="../../scripts/script.js" defer></script>
-    <script type="module">
-      import { runInputQuiz } from '../../scripts/quiz.js';
+    <script>
+      window.quizDataCache = null;
 
-      quizLabelsReady.then(() => {
-        fetch('../../data/greetings_quiz.json')
-          .then(response => response.json())
-          .then(data => {
-            runInputQuiz('input-quiz', data.inputQuiz);
-          });
-      });
+      const quizDataPromise = fetch('../../data/greetings_quiz.json')
+        .then(response => response.json())
+      
+      Promise.all([window.quizLabelsReady, quizDataPromise])
+        .then(([_, quizData]) => {
+          window.quizDataCache = quizData;
+          window.renderInputQuiz('input-quiz', quizData.inputQuiz, window.currentLang);
+        });
     </script>
   </body>
 </html>

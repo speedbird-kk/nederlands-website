@@ -9,7 +9,6 @@ const navbarPath = isTopic ? '../../navbar.html' : 'navbar.html';
 const navbarjsonPath = isTopic ? '../../data/navbar.json' : 'data/navbar.json';
 const pagejsonPath = isTopic ? `../../data/${page}.json` : `data/${page}.json`;
 
-
 // Get translations from json file
 function setLanguage(lang) {
     
@@ -47,6 +46,12 @@ function setLanguage(lang) {
 
         currentLang = lang;
     });
+
+    if (window.quizDataCache && window.quizLabelsReady) {
+        window.quizLabelsReady.then(() => {
+            window.renderInputQuiz('input-quiz', window.quizDataCache.inputQuiz, currentLang);
+        });
+    }
 }
 
 // Load navbar.html into #navbar
