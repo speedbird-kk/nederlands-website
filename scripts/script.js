@@ -5,9 +5,9 @@ let currentLang = localStorage.getItem('lang') || 'en';
 const page = window.location.pathname.split('/').pop().replace('.html', '') || 'index';
 const isTopic = window.location.pathname.includes('/topics/');
 
-const navbarPath = isTopic ? '../navbar.html' : 'navbar.html';
-const navbarjsonPath = isTopic ? '../data/navbar.json' : 'data/navbar.json';
-const pagejsonPath = isTopic ? `../data/${page}.json` : `data/${page}.json`;
+const navbarPath = isTopic ? '../../navbar.html' : 'navbar.html';
+const navbarjsonPath = isTopic ? '../../data/navbar.json' : 'data/navbar.json';
+const pagejsonPath = isTopic ? `../../data/${page}.json` : `data/${page}.json`;
 
 
 // Get translations from json file
@@ -37,7 +37,7 @@ function setLanguage(lang) {
                 transSpan.textContent = translations[id];
             } else if (element.tagName === "IMG" || icon) {
                 const img = icon || element;
-                const imgsrcPath = isTopic ? `../images/${translations[id]}` : `images/${translations[id]}`;
+                const imgsrcPath = isTopic ? `../../images/${translations[id]}` : `images/${translations[id]}`;
                 img.src = imgsrcPath;
                 img.alt = translations[id];
             } else {
@@ -59,7 +59,7 @@ fetch(navbarPath)
         const links = document.querySelectorAll('.nav-bar a[data-page]');
         links.forEach(link => {
             const navPage = link.getAttribute('data-page');
-            const resolvedPath = isTopic ? `../${navPage}` : navPage;
+            const resolvedPath = isTopic ? `../../${navPage}` : navPage;
 
             link.setAttribute('href', resolvedPath);
         });
@@ -73,7 +73,7 @@ fetch(navbarPath)
             setLanguage(currentLang);
         });
 
-        const pagemapPath = isTopic ? '../data/pagemap.json' : 'data/pagemap.json';
+        const pagemapPath = isTopic ? '../../data/pagemap.json' : 'data/pagemap.json';
 
         // Ensure current page highlighted
         fetch(pagemapPath)
@@ -92,3 +92,32 @@ fetch(navbarPath)
 
         setLanguage(currentLang);
     });
+
+let topicType = null;
+let topicListPath = null;
+
+// Get href to next topic buttons
+if (window.location.pathname.includes('/topics/vocabulary')) {
+    topicType = 'vocabulary';
+    topicListPath = '../../data/vocab_topics.json';
+} else if (window.location.pathname.includes('/topics/grammar')) {
+    topicType = 'grammar';
+    topicListPath = '../../data/grammar_topics.json';
+}
+
+if (topicType && isTopic) {
+    fetch(topicListPath)
+        .then(response => response.json())
+        .then(topicList => {
+            const current = page;
+            const index = topicList.indexOf(current);
+            const nextTopic = topicList[index + 1];
+
+            if (nextTopic) {
+                const nextBtn = document.getElementById('next_topic_btn');
+                nextBtn.href = `../../topics/${topicType}/${nextTopic}.html`;
+            } else {
+                document.getElementById('next_topic_wrapper').style.display = 'none';
+            }
+        });
+}

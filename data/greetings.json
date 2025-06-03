@@ -32,7 +32,9 @@
         "fine": "Fine",
         "not": "Not so good",
         "bad": "Bad",
-        "and": "And you?"
+        "and": "And you?",
+
+        "next_topic_btn": "Next topic"
     },
 
     "fr": {
@@ -68,6 +70,8 @@
         "fine": "Très bien",
         "not": "Pas très bien",
         "bad": "Mal",
-        "and": "Et toi ?"
+        "and": "Et toi ?",
+
+        "next_topic_btn": "Sujet suivant"
     }
 }

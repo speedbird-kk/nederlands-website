@@ -64,16 +64,18 @@ body {
 
 .translation-table th, .translation-table td {
     border: 1px solid black;
-    width: 300px;
-    padding: 10px;
+    width: 280px;
+    padding: 8px;
 }
 
 .translation-table th {
     text-align: center;
+    background-color: #fbc053;
 }
 
 .translation-table td {
     text-align: left;
+    background-color: #e7e6e6;
 }
 
 .focus {
@@ -92,6 +94,26 @@ body {
     border-spacing: 5px 5px;
     margin-left: 2rem;
     text-align: center;
+}
+
+.next-topic {
+    text-align: right;
+    margin-top: 2rem;
+}
+
+.next-button {
+    display: inline-block;
+    background-color: darkblue;
+    color: white;
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+.next-button:hover {
+    background-color: darkorange;
 }
 
 .noun {
