@@ -11,6 +11,7 @@ const pagejsonPath = isTopic ? `../../data/${page}.json` : `data/${page}.json`;
 
 // Get translations from json file
 function setLanguage(lang) {
+    window.currentLang = lang;
     
     Promise.all([
         fetch(pagejsonPath).then(response => response.json()),
@@ -43,13 +44,12 @@ function setLanguage(lang) {
                 element.textContent = translations[id];
             }
         });
-
-        currentLang = lang;
     });
 
     if (window.quizDataCache && window.quizLabelsReady) {
         window.quizLabelsReady.then(() => {
-            window.renderInputQuiz('input-quiz', window.quizDataCache.inputQuiz, currentLang);
+            window.renderInputQuiz('input-quiz', window.quizDataCache.inputQuiz, window.currentLang);
+            window.renderConversationQuiz('conversation-quiz', window.quizDataCache.conversationQuiz, window.currentLang);
         });
     }
 }

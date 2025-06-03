@@ -13,11 +13,25 @@
             "answer": "Goedenavond"
         }
     ],
-    "ConversationQuiz": [
+    "conversationQuiz": [
         {
-            "prompt": "Hoi",
-            "instruction": "Say hi back!",
-            "answers": ["Hoi"]
+            "prompt": "Hoi!",
+            "instruction": ["Say \"hi\" back:", "Dites \"salut\" en retour :"],
+            "answers": ["Hoi", "Hallo"]
+        },
+        {
+            "instruction": ["Ask \"how are you?\":", "Demandez \"comment vas-tu\" :"],
+            "answers": ["Hoe gaat het met je", "Hoe gaat het"]
+        },
+        {
+            "prompt": "Goed. En met jou?",
+            "instruction": ["Respond with how you are:", "Répondez en disant comment vous allez :"],
+            "answers": ["Goed", "Prima", "Niet zo goed", "Slecht"]
+        },
+        {
+            "prompt": "Oké, dank je! Doei!",
+            "instruction": ["Say \"bye!\" or \"see you!\" to finish:", "Dites \"ciao !\" ou \"au revoir !\" pour conclure :"],
+            "answers": ["Doei", "Tot ziens", "Dag"]
         }
     ]
 }

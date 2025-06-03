@@ -2,7 +2,8 @@
   <head>
     <meta charset="UTF-8" />
     <title id="head_title"></title>
-    <link rel="stylesheet" type="text/css" href="../../styles/style.css">    
+    <link rel="stylesheet" type="text/css" href="../../styles/style.css">
+    <link rel="stylesheet" type="text/css" href="../../styles/quiz.css">    
   </head>
 
   <body>
@@ -10,10 +11,11 @@
     <nav id="navbar"></nav>
 
     <main>
-      <h2 id="title">
+      <div class="gap"></div>
+      <h1 id="title">
         <span class="trans"></span>
         <span class="nl"> (Groeten in het Nederlands)</span>
-      </h2>
+      </h1>
       <p id="intro"></p>
     </main>
 
@@ -52,6 +54,10 @@
         <tr>
           <td>Tot ziens</td>
           <td id="see_you"></td>
+        </tr>
+        <tr>
+          <td>Dank je</td>
+          <td id="thanks"></td>
         </tr>
       </tbody>
     </table>
@@ -112,10 +118,15 @@
       </tbody>
     </table>
 
-    <section>
+    <section class="quiz-section">
       <h2>Quiz</h2>
       <p id="instruction_1"></p>
       <div id="input-quiz"></div>
+    </section>
+
+    <section class="quiz-section">
+      <p id="instruction_2"></p>
+      <div id="conversation-quiz"></div>
     </section>
 
     <div id="next_topic_wrapper" class="next-topic">
@@ -125,16 +136,19 @@
     <script src="../../scripts/quiz.js" defer></script>
     <script src="../../scripts/script.js" defer></script>
     <script>
-      window.quizDataCache = null;
+      document.addEventListener('DOMContentLoaded', () => {
+        window.currentLang = localStorage.getItem('lang') || en;
 
-      const quizDataPromise = fetch('../../data/greetings_quiz.json')
+        const quizDataPromise = fetch('../../data/greetings_quiz.json')
         .then(response => response.json())
       
       Promise.all([window.quizLabelsReady, quizDataPromise])
         .then(([_, quizData]) => {
           window.quizDataCache = quizData;
           window.renderInputQuiz('input-quiz', quizData.inputQuiz, window.currentLang);
+          window.renderConversationQuiz('conversation-quiz', quizData.conversationQuiz, window.currentLang);
         });
+      });
     </script>
   </body>
 </html>

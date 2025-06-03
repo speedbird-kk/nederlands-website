@@ -2,12 +2,14 @@
     "en": {
         "check": "Check",
         "correct": "Correct!",
-        "wrong": "Try again!"
+        "wrong": "Try again!",
+        "done": "Completed! Well done!"
     },
 
     "fr": {
         "check": "Valider",
         "correct": "Correct !",
-        "wrong": "Réessayez !"
+        "wrong": "Réessayez !",
+        "done": "Terminé ! Bravo !"
     }
 }

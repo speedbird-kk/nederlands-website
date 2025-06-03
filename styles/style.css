@@ -41,7 +41,7 @@ body {
 }
 
 .nav-bar a:hover {
-    background-color: darkorange;
+    background-color: #e67f00;
 }
 
 #lang_toggle{
@@ -113,8 +113,10 @@ body {
 }
 
 .next-button:hover {
-    background-color: darkorange;
+    background-color: #e67f00;
 }
+
+
 
 .noun {
     background-color: lightblue;
@@ -134,4 +136,8 @@ body {
 
 .question-word {
     background-color: lightgray
+}
+
+.gap {
+    height: 5px;
 }

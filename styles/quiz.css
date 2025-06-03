@@ -1,0 +1,162 @@
+.quiz-section {
+    margin-top: 3rem;
+}
+
+/* Input Quiz */
+#input-quiz {
+  margin-left: 2rem;
+  margin-top: 2rem;
+}
+
+.quiz-item {
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.quiz-item img {
+  max-width: 100px;
+  height: auto;
+}
+
+.quiz-item input[type="text"] {
+  font-size: 1.2em;
+  padding: 0.4rem;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+  min-width: 150px;
+  transition: border-color 0.3s;
+}
+
+.quiz-item input.correct {
+  border-color: green;
+}
+
+.quiz-item input.incorrect {
+  border-color: red;
+}
+
+.quiz-item button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  background-color: #5500cc;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.quiz-item button:hover {
+  background-color: #370085;
+}
+
+.quiz-item span {
+  margin-left: 1rem;
+  font-weight: bold;
+}
+
+.quiz-item span.correct {
+  color: green;
+}
+
+.quiz-item span.incorrect {
+  color: red;
+}
+
+/* Conversation Quiz */
+#conversation-quiz {
+    margin: 2rem auto;
+    padding: 1.5rem;
+    max-width: calc(800px - 4rem);
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 8px;
+}
+
+.quiz-prompt {
+    background-color: #e0e0e0;
+    display: inline-block;
+    padding: 0.45rem 0.6rem;
+    margin-left: 0.3rem;
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+    max-width: 45%;
+    border-radius: 12px;
+    text-align: left;
+    word-wrap: break-word;
+}
+
+.quiz-instruction {
+    margin-right: 2.5rem;
+    margin-bottom: 0.25rem;
+    text-align: right;
+    font-style: italic;
+}
+
+.convo-input-row {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 1rem;
+    margin-right: 0.3rem;
+    margin-top: 0.5rem;
+    flex-wrap: wrap;
+}
+
+#conversation-quiz input[type="text"] {
+    font-size: 1.1em;
+    padding: 0.4rem;
+    border: 2px solid #ccc;
+    border-radius: 12px;
+    background-color: #b7dcfe;
+    min-width: 150px;
+    text-align: left;
+    transition: border-color 0.3s;
+    margin-top: 0.5rem;
+}
+
+#conversation-quiz input.correct {
+    border-color: green;
+}
+
+#conversation-quiz input.incorrect {
+    border-color: red;
+}
+
+#conversation-quiz button {
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    background-color: #5500cc;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+#conversation-quiz button:hover {
+    background-color: #370085;
+}
+
+.convo-quiz-feedback {
+    display: block;
+    text-align: right;
+    margin-right: 2.5rem;
+    margin-top: 0.5rem;
+    font-weight: bold;
+}
+
+.convo-quiz-feedback.correct {
+    color: green;
+}
+
+.convo-quiz-feedback.incorrect {
+    color: red;
+}
+
+.quiz-done {
+    font-weight: bold;
+    font-size: 1.1em;
+    margin-top: 2rem;
+    color: green;
+}

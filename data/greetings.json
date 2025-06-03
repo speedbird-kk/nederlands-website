@@ -14,6 +14,7 @@
         "hi": "Hi",
         "bye": "Bye",
         "see_you": "See you later",
+        "thanks": "Thank you",
 
         "desc_1": "To ask somebody \"How are you ?\" you can say:",
         "desc_2": "which literally translates to:",
@@ -35,6 +36,7 @@
         "and": "And you?",
 
         "instruction_1": "How would you greet someone at each time of the day?",
+        "instruction_2": "Great! Let’s have a conversation. Answer everything with the words and phrases you just learned.",
 
         "next_topic_btn": "Next topic"
     },
@@ -54,6 +56,7 @@
         "hi": "Salut",
         "bye": "Salut / Ciao",
         "see_you": "Au revoir",
+        "thanks": "Merci",
 
         "desc_1": "Pour demander à quelqu'un \"Comment vas-tu ?\", vous pouvez dire:",
         "desc_2": "qui se traduit littéralement par:",
@@ -75,6 +78,7 @@
         "and": "Et toi ?",
 
         "instruction_1": "Comment salueriez-vous quelqu'un à chaque moment de la journée ?",
+        "instruction_2": "Super ! Ayez une conversation. Répondez uniquement avec les mots et expressions que vous venez d’apprendre.",
 
         "next_topic_btn": "Sujet suivant"
     }
