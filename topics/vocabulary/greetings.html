@@ -112,6 +112,12 @@
       </tbody>
     </table>
 
+    <section>
+      <h2>Quiz</h2>
+      <p id="instruction_1"></p>
+      <div id="input-quiz"></div>
+    </section>
+
     <div id="next_topic_wrapper" class="next-topic">
       <a class="next-button" id="next_topic_btn"></a>
     </div>
@@ -119,5 +125,16 @@
     <!--add next topic button and return to vocab page button-->
 
     <script src="../../scripts/script.js" defer></script>
+    <script type="module">
+      import { runInputQuiz } from '../../scripts/quiz.js';
+
+      quizLabelsReady.then(() => {
+        fetch('../../data/greetings_quiz.json')
+          .then(response => response.json())
+          .then(data => {
+            runInputQuiz('input-quiz', data.inputQuiz);
+          });
+      });
+    </script>
   </body>
 </html>

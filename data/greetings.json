@@ -34,6 +34,8 @@
         "bad": "Bad",
         "and": "And you?",
 
+        "instruction_1": "How would you greet someone at each time of the day?",
+
         "next_topic_btn": "Next topic"
     },
 
@@ -71,6 +73,8 @@
         "not": "Pas très bien",
         "bad": "Mal",
         "and": "Et toi ?",
+
+        "instruction_1": "Comment salueriez-vous quelqu'un à chaque moment de la journée ?",
 
         "next_topic_btn": "Sujet suivant"
     }

@@ -1,0 +1,13 @@
+{
+    "en": {
+        "check": "Check",
+        "correct": "Correct!",
+        "wrong": "Try again!"
+    },
+
+    "fr": {
+        "check": "Valider",
+        "correct": "Correct !",
+        "wrong": "Réessayez !"
+    }
+}

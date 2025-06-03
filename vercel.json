@@ -3,14 +3,14 @@
     { "source": "/", "destination": "/index.html" },
     { "source": "/vocabulary", "destination": "/vocabulary.html" },
     { "source": "/grammar", "destination": "/grammar.html" },
-    { "source": "/greetings", "destination": "/greetings.html"},
-    { "source": "/numbers", "destination": "/numbers.html"}
+    { "source": "topics/vocabulary/greetings", "destination": "topics/vocabulary/greetings.html"},
+    { "source": "topics/vocabulary/numbers", "destination": "topics/vocabulary/numbers.html"}
   ],
   "redirects": [
     { "source": "/index.html", "destination": "/", "permanent": true },
     { "source": "/vocabulary.html", "destination": "/vocabulary", "permanent": true },
     { "source": "/grammar.html", "destination": "/grammar", "permanent": true },
-    { "source": "/greetings.html", "destination": "/greetings", "permanent": true },
-    { "source": "/numbers.html", "destination": "/numbers", "permanent": true }
+    { "source": "topics/vocabulary/greetings.html", "destination": "topics/vocabulary/greetings", "permanent": true },
+    { "source": "topics/vocabulary/numbers.html", "destination": "topics/vocabulary/numbers", "permanent": true }
   ]
 }
