@@ -1,0 +1,21 @@
+:root {
+    --main-bg-colour: #fdf5e3;
+    --alt-bg-colour: #e7e6e6;
+    --emphasis-bg-colour: #fbc053;
+    --main-body-width: 800px;
+
+    --main-nav-colour: darkblue;
+    --darker-nav-colour: #001f4d;
+    --hover-nav-colour: #e67f00;
+
+    --alt-btn-colour: #5500cc;
+    --hover-alt-btn-colour: #370085;
+
+    --indent-margin: 2rem;
+    --larger-font-size: 1.2em;
+
+    --form-border-colour: #ccc;
+
+    --main-content-width: 280px;
+    --main-content-vertical-margin: 30px;
+}

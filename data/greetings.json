@@ -36,7 +36,7 @@
         "and": "And you?",
 
         "instruction_1": "How would you greet someone at each time of the day?",
-        "instruction_2": "Great! Let’s have a conversation. Answer everything with the words and phrases you just learned.",
+        "instruction_2": "Great! Let's have a conversation. Answer everything with the words and phrases you just learned.",
 
         "next_topic_btn": "Next topic"
     },
@@ -58,8 +58,8 @@
         "see_you": "Au revoir",
         "thanks": "Merci",
 
-        "desc_1": "Pour demander à quelqu'un \"Comment vas-tu ?\", vous pouvez dire:",
-        "desc_2": "qui se traduit littéralement par:",
+        "desc_1": "Pour demander à quelqu'un « Comment vas-tu ? », vous pouvez dire :",
+        "desc_2": "qui se traduit littéralement par :",
 
         "how": "Comment ",
         "goes": "va-",
@@ -67,7 +67,7 @@
         "with": "avec ",
         "you": "toi ?",
 
-        "desc_3": "Pour répondre, vous pouvez dire:",
+        "desc_3": "Pour répondre, vous pouvez dire :",
 
         "dutch_2": "Néerlandais",
         "lang_2": "Français",
@@ -78,7 +78,7 @@
         "and": "Et toi ?",
 
         "instruction_1": "Comment salueriez-vous quelqu'un à chaque moment de la journée ?",
-        "instruction_2": "Super ! Ayez une conversation. Répondez uniquement avec les mots et expressions que vous venez d’apprendre.",
+        "instruction_2": "Super ! Ayez une conversation. Répondez uniquement avec les mots et expressions que vous venez d'apprendre.",
 
         "next_topic_btn": "Sujet suivant"
     }

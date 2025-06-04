@@ -22,9 +22,9 @@
 }
 
 .quiz-item input[type="text"] {
-  font-size: 1.2em;
+  font-size: var(--larger-font-size);
   padding: 0.4rem;
-  border: 2px solid #ccc;
+  border: 2px solid var(--form-border-colour);
   border-radius: 5px;
   min-width: 150px;
   transition: border-color 0.3s;
@@ -41,7 +41,7 @@
 .quiz-item button {
   padding: 0.5rem 1rem;
   font-size: 1rem;
-  background-color: #5500cc;
+  background-color: var(--alt-btn-colour);
   color: white;
   border: none;
   border-radius: 5px;
@@ -49,7 +49,7 @@
 }
 
 .quiz-item button:hover {
-  background-color: #370085;
+  background-color: var(--hover-alt-btn-colour);
 }
 
 .quiz-item span {
@@ -69,7 +69,7 @@
 #conversation-quiz {
     margin: 2rem auto;
     padding: 1.5rem;
-    max-width: calc(800px - 4rem);
+    max-width: calc(var(--main-body-width) - 100px);
     background-color: white;
     border: 2px solid black;
     border-radius: 8px;
@@ -108,7 +108,7 @@
 #conversation-quiz input[type="text"] {
     font-size: 1.1em;
     padding: 0.4rem;
-    border: 2px solid #ccc;
+    border: 2px solid var(--form-border-colour);
     border-radius: 12px;
     background-color: #b7dcfe;
     min-width: 150px;
@@ -128,14 +128,14 @@
 #conversation-quiz button {
     padding: 0.5rem 1rem;
     font-size: 1rem;
-    background-color: #5500cc;
+    background-color: var(--alt-btn-colour);
     color: white;
     border: none;
     border-radius: 5px;
 }
 
 #conversation-quiz button:hover {
-    background-color: #370085;
+    background-color: var(--hover-alt-btn-colour);
 }
 
 .convo-quiz-feedback {
@@ -156,7 +156,7 @@
 
 .quiz-done {
     font-weight: bold;
-    font-size: 1.1em;
+    font-size: var(--larger-font-size);
     margin-top: 2rem;
     color: green;
 }

@@ -1,9 +1,47 @@
 {
     "en": {
-        "head_title": "Numbers"
+        "head_title": "Numbers",
+
+        "title": "Numbers",
+        "intro": "You will learn how to count from 0 to 100 in Dutch! Here are the numbers from 1 to 13:",
+
+        "one": "(sometimes also written as \"één\")",
+        "desc_1": "From 14 to 19, simply take the numbers from 4 to 9 and add 10, \"-tien\", to it.",
+        "desc_2": "For multiples of 10 from 20 and onwards (20, 30, 40,…, 90) take the numbers 2 - 9 and add \"-tig\" to it. But be careful: 20, 30 and 80 are slightly irregular!",
+        "desc_3": "For other numbers, they are said the other way round. First, say the units (1 - 9) then say \"en\" (which means \"and\") and then say the tens. For example:",
+
+        "dutch": "Dutch",
+        "lang": "English",
+        "twenty": "Twenty",
+        "four": "four",
+        "fifty": "Fifty",
+        "two": "two",
+        "eighty": "Eighty",
+        "seven": "seven",
+
+        "desc_4": "Note: Typically, Dutch numbers are written without hyphens.In this case, however, if the units end with the letter \"e\" (\"twee\", \"drie\"), then \"en\" must be written as \"ën\" with two dots above the \"e\". In the above table, \"twee-en-vijftig\" would become \"tweeënvijftig\"."
     },
 
     "fr": {
-        "head_title": "Nombres"
+        "head_title": "Nombres",
+
+        "title": "Nombres",
+        "intro": "Vous allez apprendre à compter de 0 à 100 en Néerlandais ! Voici les nombres de 1 à 13 :",
+
+        "one": "(parfois écrit aussi comme \"één\")",
+        "desc_1": "De 14 à 19, il suffit de prendre les nombres de 4 à 9 et d'y ajouter 10, soit « -tien ».",
+        "desc_2": "Pour les multiples de 10 à partir de 20 (20, 30, 40,…, 90), prenez les chiffres de 2 à 9 et ajoutez « -tig ». Mais attention : 20, 30 et 80 sont légèrement irréguliers !",
+        "desc_3": "Pour les autres nombres, l'ordre est inversé par rapport au français. Commencez par dire les unités (1 à 9), puis dites « en » (qui signifie « et »), et ensuite dites les dizaines. Par exemple :",
+
+        "dutch": "Néerlandais",
+        "lang": "Français",
+        "twenty": "Vingt",
+        "four": "quatre",
+        "fifty": "Cinquante",
+        "two": "deux",
+        "eighty": "Quatre-vingt",
+        "seven": "sept",
+
+        "desc_4": "Remarque : En néerlandais, les nombres sont généralement écrits sans tirets. Cependant, si les unités se terminent par la lettre « e » (comme dans « twee », « drie »), alors « en » doit s'écrire « ën », avec deux points sur le « e ». Dans ce cas, « twee-en-vijftig » devient « tweeënvijftig »."
     }
 }

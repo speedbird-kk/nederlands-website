@@ -1,7 +1,7 @@
 body {
     font-family: 'Arial';
-    background-color: #fdf5e3;
-    max-width: 800px;
+    background-color:var(--main-bg-colour);
+    max-width: var(--main-body-width);
     margin: 0 auto 2rem auto;
     padding-top: 60px;
     line-height: 1.6;
@@ -14,7 +14,7 @@ body {
     width: 100%;
     margin: 0;
     padding: 0;
-    background-color: darkblue;
+    background-color: var(--main-nav-colour);
     z-index: 1000;
     display: flex;
     list-style: none;
@@ -26,14 +26,14 @@ body {
     display: block;
     padding: 0.9rem 1.6rem;
     text-decoration: none;
-    background-color: darkblue;
+    background-color: var(--main-nav-colour);
     color: white;
     transition: background-color 0.2;
 }
 
 .nav-bar a.active {
     font-weight: bold;
-    background-color: #001f4d;
+    background-color: var(--darker-nav-colour);
 }
 
 .nav-bar li:last-child {
@@ -41,7 +41,7 @@ body {
 }
 
 .nav-bar a:hover {
-    background-color: #e67f00;
+    background-color: var(--hover-nav-colour);
 }
 
 #lang_toggle{
@@ -57,30 +57,40 @@ body {
     width: 20px;
 }
 
+.info-sheet {
+    display: inline-block;
+    margin-left: var(--indent-margin);
+    padding-right: var(--indent-margin);
+    background-color: var(--alt-bg-colour);
+    border: 1px solid black;
+    border-radius: 5px;
+    overflow-x: auto;
+}
+
 .translation-table {
     border-collapse: collapse;
-    margin: 30px auto;
+    margin: var(--main-content-vertical-margin) auto;
 }
 
 .translation-table th, .translation-table td {
     border: 1px solid black;
-    width: 280px;
+    width: var(--main-content-width);
     padding: 8px;
 }
 
 .translation-table th {
     text-align: center;
-    background-color: #fbc053;
+    background-color: var(--emphasis-bg-colour);
 }
 
 .translation-table td {
     text-align: left;
-    background-color: #e7e6e6;
+    background-color: var(--alt-bg-colour);
 }
 
 .focus {
-    margin-left: 2rem;
-    font-size: 1.2em;
+    margin-left: var(--indent-margin);
+    font-size: var(--larger-font-size);
     font-weight: 500;
 }
 
@@ -92,7 +102,7 @@ body {
 .word-for-word {
     border-collapse: separate;
     border-spacing: 5px 5px;
-    margin-left: 2rem;
+    margin-left: var(--indent-margin);
     text-align: center;
 }
 
@@ -103,7 +113,7 @@ body {
 
 .next-button {
     display: inline-block;
-    background-color: darkblue;
+    background-color: var(--main-nav-colour);
     color: white;
     padding: 0.6rem 1.2rem;
     border-radius: 6px;
@@ -113,7 +123,7 @@ body {
 }
 
 .next-button:hover {
-    background-color: #e67f00;
+    background-color: var(--hover-nav-colour);
 }
 
 

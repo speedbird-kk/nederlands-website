@@ -16,11 +16,11 @@
     "conversationQuiz": [
         {
             "prompt": "Hoi!",
-            "instruction": ["Say \"hi\" back:", "Dites \"salut\" en retour :"],
+            "instruction": ["Say \"hi\" back:", "Dites « salut » en retour :"],
             "answers": ["Hoi", "Hallo"]
         },
         {
-            "instruction": ["Ask \"how are you?\":", "Demandez \"comment vas-tu\" :"],
+            "instruction": ["Ask \"how are you?\":", "Demandez « comment vas-tu » :"],
             "answers": ["Hoe gaat het met je", "Hoe gaat het"]
         },
         {
@@ -30,7 +30,7 @@
         },
         {
             "prompt": "Oké, dank je! Doei!",
-            "instruction": ["Say \"bye!\" or \"see you!\" to finish:", "Dites \"ciao !\" ou \"au revoir !\" pour conclure :"],
+            "instruction": ["Say \"bye!\" or \"see you!\" to finish:", "Dites « ciao ! » ou « au revoir ! » pour conclure :"],
             "answers": ["Doei", "Tot ziens", "Dag"]
         }
     ]
