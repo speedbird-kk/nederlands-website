@@ -7,7 +7,8 @@
         
         "contents_title": "Table of Contents",
         "content_1": "Greetings",
-        "content_2": "Numbers"
+        "content_2": "Numbers",
+        "content_3": "Introducing yourself"
     },
 
     "fr": {
@@ -18,6 +19,7 @@
 
         "contents_title": "Table des Matières",
         "content_1": "Salutations",
-        "content_2": "Nombres"
+        "content_2": "Nombres",
+        "content_3": "Vous présenter"
     }
 }

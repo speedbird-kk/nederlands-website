@@ -1,0 +1,20 @@
+{
+    "inputQuiz": [
+        {
+            "prompt": "36",
+            "answer": "zesendertig"
+        },
+        {
+            "prompt": "49",
+            "answer": "negenenveertig"
+        },
+        {
+            "prompt": "83",
+            "answer": "drieentachtig"
+        },
+        {
+            "prompt": "91",
+            "answer": "eenennegentig"
+        }
+    ]
+}

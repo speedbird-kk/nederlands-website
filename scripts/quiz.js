@@ -2,7 +2,12 @@
 
 // Make case insensitive and ignore punctuation
 function normaliseAnswer(str) {
-    return str.toLowerCase().replace(/[.,!?]/g, '').trim();
+    return str
+        .toLowerCase()
+        .normalize("NFD") // Decompose accents
+        .replace(/[\u0300-\u036f]/g, '') // Remove diacritical marks
+        .replace(/[.,!?-]/g, ''). // Remove punctuation and hyphens
+        trim();
 }
 
 // Get quiz labels

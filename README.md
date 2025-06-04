@@ -21,6 +21,15 @@ Each topic also has a quiz whereby users enter their answers in a form and can c
 4. Edit the script so that it fetches the correct json file depending on the page, and applies the same script process to each page
 5. Add topic_quiz.json files which has all the question / answer pairs of each quiz and make a quiz_script.js capable of checking answers from the json file if that is needed
 
+
+Other specific things to work on:
+1. Configure inputQuiz to enable multiple possible answers
+2. Make it possible to do two quizzes of the same type on one page (with different id)
+3. Show the "done" message on the last quiz of the site every time once every quiz is done correctly / all input boxes disabled
+4. Add button to put diacritics in the input, specifically ë
+5. Add the "next_topic_btn" message automatically to the end of the json files for every page in topics
+
+
 # HTML Starter
 
 This is a starter HTML5 templates which is configured with Vercel Analytics (through a `script` tag), advanced routing with [Vercel Edge Middleware](https://vercel.com/docs/concepts/functions/edge-middleware), as well as some basic styles

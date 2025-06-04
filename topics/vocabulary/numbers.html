@@ -39,14 +39,14 @@
         <li>Elf</li>
         <li>Twalf</li>
         <li>Dertien</li>
+        <li>Veertien</li>
       </ol>
     </div>
     
     <p id="desc_1"></p>
 
     <div class="info-sheet">
-      <ol start="14">
-        <li>Viertien</li>
+      <ol start="15">
         <li>Vijftien</li>
         <li>Zestien</li>
         <li>Zeventien</li>
@@ -61,7 +61,7 @@
       <ol>
         <li value="20"><strong>Twintig</strong></li>
         <li value="30"><strong>Dertig</strong></li>
-        <li value="40">Viertig</li>
+        <li value="40"><strong>Veertig</strong></li>
         <li value="50">Vijftig</li>
         <li value="60">Zestig</li>
         <li value="70">Zeventig</li>
@@ -109,8 +109,36 @@
 
     <p id="desc_4"></p>
 
-    <!--add next topic button and return to vocab page button-->
+    <p id="desc_5">
+      <span class="trans"></span>
+      <span class="nl">"<strong>honderd</strong>".</span>
+    </p>
 
+    <section class="quiz-section">
+      <h2>Quiz</h2>
+      <p id="instruction_1"></p>
+      <div id="input-quiz"></div>
+    </section>
+
+    <div id="next_topic_wrapper" class="next-topic">
+      <a class="next-button" id="next_topic_btn"></a>
+    </div>
+
+    <script src="../../scripts/quiz.js" defer></script>
     <script src="../../scripts/script.js" defer></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        window.currentLang = localStorage.getItem('lang') || 'en';
+
+        const quizDataPromise = fetch('../../data/numbers_quiz.json')
+        .then(response => response.json())
+      
+      Promise.all([window.quizLabelsReady, quizDataPromise])
+        .then(([_, quizData]) => {
+          window.quizDataCache = quizData;
+          window.renderInputQuiz('input-quiz', quizData.inputQuiz, window.currentLang);
+        });
+      });
+    </script>
   </body>
 </html>
