@@ -14,7 +14,6 @@ window.quizLabelsReady = fetch('../../data/quiz_labels.json')
 
 // Simple input quiz
 window.renderInputQuiz = function(containerId, quizData, currentLang) {
-    console.log(currentLang);
     const container = document.getElementById(containerId);
     if (!container) return;
     container.innerHTML = '';
@@ -75,7 +74,6 @@ window.renderInputQuiz = function(containerId, quizData, currentLang) {
 
 // Conversation quiz
 window.renderConversationQuiz = function (containerId, quizData, currentLang) {
-    console.log(currentLang);
     const container = document.getElementById(containerId);
     if (!container) return;
     container.innerHTML = '';
