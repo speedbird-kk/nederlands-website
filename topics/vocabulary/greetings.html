@@ -137,7 +137,7 @@
     <script src="../../scripts/script.js" defer></script>
     <script>
       document.addEventListener('DOMContentLoaded', () => {
-        window.currentLang = localStorage.getItem('lang') || en;
+        window.currentLang = localStorage.getItem('lang') || 'en';
 
         const quizDataPromise = fetch('../../data/greetings_quiz.json')
         .then(response => response.json())
