@@ -1,0 +1,93 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title id="head_title"></title>
+    <link rel="stylesheet" type="text/css" href="../../styles/style.css">
+    <link rel="stylesheet" type="text/css" href="../../styles/variables.css">
+    <link rel="stylesheet" type="text/css" href="../../styles/quiz.css">    
+  </head>
+
+  <body>
+
+    <nav id="navbar"></nav>
+
+    <main>
+      <div class="gap"></div>
+      <h1 id="title">
+        <span class="trans"></span>
+        <span class="nl"> (Over jezelf vertellen)</span>
+      </h1>
+      <p id="intro"></p>
+    </main>
+
+    <p>PAGE CURRENTLY UNDER CONSTRUCTION</p>
+
+    <table class="translation-table">
+        <thead>
+            <tr>
+                <th id="dutch"></th>
+                <th id="lang"></th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Ik ben...</td>
+                <td id="am"></td>
+            </tr>
+            <tr>
+                <td>Ik heet...</td>
+                <td id="name"></td>
+            </tr>
+            <tr>
+                <td>Ik ben... jaar oud</td>
+                <td id="age"></td>
+            </tr>
+            <tr>
+                <td>Ik kom uit...</td>
+                <td id="from"></td>
+            </tr>
+            <tr>
+                <td>Ik woon in...</td>
+                <td id="live"></td>
+            </tr>
+            <tr>
+                <td>Ik ben op... jarig</td>
+                <td id="birthday"></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <section class="quiz-section">
+      <h2>Quiz</h2>
+      <p id="instruction_1"></p>
+      <div id="fill-quiz"></div>
+    </section>
+
+    <section class="quiz-section">
+        <p id="instruction_2"></p>
+        <div id="conversation-quiz"></div>
+    </section>
+
+    <div id="next_topic_wrapper" class="next-topic">
+      <a class="next-button" id="next_topic_btn"></a>
+    </div>
+
+    <script src="../../scripts/quiz.js" defer></script>
+    <script src="../../scripts/script.js" defer></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        window.currentLang = localStorage.getItem('lang') || 'en';
+
+        const quizDataPromise = fetch('../../data/introductions_quiz.json')
+        .then(response => response.json())
+      
+      Promise.all([window.quizLabelsReady, quizDataPromise])
+        .then(([_, quizData]) => {
+          window.quizDataCache = quizData;
+          window.renderFillQuiz('fill-quiz', quizData.fillQuiz, window.currentLang);
+          window.renderConversationQuiz('conversation-quiz', quizData.conversationQuiz, window.currentLang);
+        });
+      });
+    </script>
+  </body>
+</html>

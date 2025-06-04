@@ -67,96 +67,168 @@
 
 /* Conversation Quiz */
 #conversation-quiz {
-    margin: 2rem auto;
-    padding: 1.5rem;
-    max-width: calc(var(--main-body-width) - 100px);
-    background-color: white;
-    border: 2px solid black;
-    border-radius: 8px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  max-width: calc(var(--main-body-width) - 100px);
+  background-color: white;
+  border: 2px solid black;
+  border-radius: 8px;
 }
 
 .quiz-prompt {
-    background-color: #e0e0e0;
-    display: inline-block;
-    padding: 0.45rem 0.6rem;
-    margin-left: 0.3rem;
-    margin-top: 1rem;
-    margin-bottom: 0.5rem;
-    max-width: 45%;
-    border-radius: 12px;
-    text-align: left;
-    word-wrap: break-word;
+  background-color: #e0e0e0;
+  display: inline-block;
+  padding: 0.45rem 0.6rem;
+  margin-left: 0.3rem;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+  max-width: 45%;
+  border-radius: 12px;
+  text-align: left;
+  word-wrap: break-word;
 }
 
 .quiz-instruction {
-    margin-right: 2.5rem;
-    margin-bottom: 0.25rem;
-    text-align: right;
-    font-style: italic;
+  margin-right: 2.5rem;
+  margin-bottom: 0.25rem;
+  text-align: right;
+  font-style: italic;
 }
 
 .convo-input-row {
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
-    gap: 1rem;
-    margin-right: 0.3rem;
-    margin-top: 0.5rem;
-    flex-wrap: wrap;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 1rem;
+  margin-right: 0.3rem;
+  margin-top: 0.5rem;
+  flex-wrap: wrap;
 }
 
 #conversation-quiz input[type="text"] {
-    font-size: 1.1em;
-    padding: 0.4rem;
-    border: 2px solid var(--form-border-colour);
-    border-radius: 12px;
-    background-color: #b7dcfe;
-    min-width: 150px;
-    text-align: left;
-    transition: border-color 0.3s;
-    margin-top: 0.5rem;
+  font-size: 1.1em;
+  padding: 0.4rem;
+  border: 2px solid var(--form-border-colour);
+  border-radius: 12px;
+  background-color: #b7dcfe;
+  min-width: 150px;
+  text-align: left;
+  transition: border-color 0.3s;
+  margin-top: 0.5rem;
 }
 
 #conversation-quiz input.correct {
-    border-color: green;
+  border-color: green;
 }
 
 #conversation-quiz input.incorrect {
-    border-color: red;
+  border-color: red;
 }
 
 #conversation-quiz button {
-    padding: 0.5rem 1rem;
-    font-size: 1rem;
-    background-color: var(--alt-btn-colour);
-    color: white;
-    border: none;
-    border-radius: 5px;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  background-color: var(--alt-btn-colour);
+  color: white;
+  border: none;
+  border-radius: 5px;
 }
 
 #conversation-quiz button:hover {
-    background-color: var(--hover-alt-btn-colour);
+  background-color: var(--hover-alt-btn-colour);
 }
 
 .convo-quiz-feedback {
-    display: block;
-    text-align: right;
-    margin-right: 2.5rem;
-    margin-top: 0.5rem;
-    font-weight: bold;
+  display: block;
+  text-align: right;
+  margin-right: 2.5rem;
+  margin-top: 0.5rem;
+  font-weight: bold;
 }
 
 .convo-quiz-feedback.correct {
-    color: green;
+  color: green;
 }
 
 .convo-quiz-feedback.incorrect {
-    color: red;
+  color: red;
 }
 
 .quiz-done {
-    font-weight: bold;
-    font-size: var(--larger-font-size);
-    margin-top: 2rem;
-    color: green;
+  font-weight: bold;
+  font-size: var(--larger-font-size);
+  margin-top: 2rem;
+  color: green;
+}
+
+/* Fill Quiz */
+.fill-quiz-wrapper {
+  font-size: 1.1em;
+  margin: 2rem auto;
+  padding: 1rem 1.5rem;
+  max-width: calc(var(--main-body-width) - 100px);
+  background-color: white;
+  border: 2px solid black;
+  border-radius: 8px;
+}
+
+.fill-quiz-check {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-top: 1rem;
+  gap: 0.1rem;
+}
+
+#fill-quiz input[type="text"] {
+  font-size: 1.1em;
+  padding: 0.4rem;
+  border: 2px solid var(--form-border-colour);
+  border-radius: 12px;
+  max-width: 120px;
+  text-align: left;
+  transition: border-color 0.3s;
+  margin-top: 0.5rem;
+}
+
+.fill-quiz-button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  background-color: var(--alt-btn-colour);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.fill-quiz-button:hover {
+  background-color: var(--hover-alt-btn-colour);
+}
+
+.quiz-feedback {
+  margin-right: 2.5rem;
+  margin-top: 0.5rem;
+  font-weight: bold;
+  height: 1.5em;
+  line-height: 1.5em;
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.quiz-feedback.correct {
+  color: green
+}
+
+.quiz-feedback.incorrect {
+  color: red;
+}
+
+#fill-quiz input.correct {
+  border-color: green;
+}
+
+#fill-quiz input.incorrect {
+  border-color: red;
 }

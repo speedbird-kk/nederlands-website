@@ -1,0 +1,30 @@
+{
+    "en": {
+        "head_title": "Introductions",
+
+        "title": "Introducing yourself",
+        "intro": "Here are some popular phrases to use when introducing yourself in Dutch!",
+
+        "dutch": "Dutch",
+        "lang": "English",
+
+        "am": "I am...",
+        "name": "My name is...",
+        "age": "I am... years old",
+        "from": "I come from...",
+        "live": "I live in...",
+        "birthday": "My birthday is on...",
+
+        "instruction_1": "Fill in the blanks to complete the introduction:",
+        "instruction_2": "Let's have a conversation by asking questions you just learned to get to know somebody!",
+
+        "next_topic_btn": "Next topic"
+    },
+
+    "fr": {
+        "head_title": "Présentations",
+
+        "title": "Vous présenter",
+        "intro": "Voici quelques phrases courantes à utiliser lorsque vous vous présentez en néerlandais !"
+    }
+}

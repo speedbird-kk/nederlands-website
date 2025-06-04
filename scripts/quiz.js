@@ -156,3 +156,68 @@ window.renderConversationQuiz = function (containerId, quizData, currentLang) {
 
     showStep();
 };
+
+window.renderFillQuiz = function(containerId, quizData, currentLang) {
+    const container = document.getElementById(containerId);
+    if(!container) return;
+    container.innerHTML = '';
+
+    const wrapper = document.createElement('div');
+    wrapper.classList.add('fill-quiz-wrapper');
+
+    const inputs = [];
+
+    quizData.forEach((part) => {
+        if (part.text) {
+            const span = document.createElement('span');
+            span.textContent = part.text;
+            wrapper.appendChild(span);
+        }
+
+        if (part.answers) {
+            const input = document.createElement('input');
+            input.type = 'text';
+            input.dataset.answers = JSON.stringify(part.answers);
+            inputs.push(input);
+            wrapper.appendChild(input);
+        }
+    });
+
+    const checkButton = document.createElement('button');
+    checkButton.textContent = window.quizLabels?.[currentLang]?.check || 'Check';
+    checkButton.classList.add('fill-quiz-button');
+
+    const feedback = document.createElement('p');
+    feedback.classList.add('quiz-feedback');
+
+    checkButton.addEventListener('click', () => {
+        let allCorrect = true;
+
+        inputs.forEach((input) => {
+            const userAnswer = normaliseAnswer(input.value);
+            const correctAnswers = JSON.parse(input.dataset.answers).map(normaliseAnswer);
+
+            if (correctAnswers.includes(userAnswer)) {
+                input.classList.remove('incorrect');
+                input.classList.add('correct');
+                input.disabled = true;
+            } else {
+                input.classList.add('incorrect');
+                allCorrect = false;
+            }
+        });
+
+        feedback.textContent = allCorrect
+            ? window.quizLabels?.[currentLang]?.correct || 'Correct!'
+            : window.quizLabels?.[currentLang]?.wrong || 'Try again!';
+        feedback.classList.toggle('correct', allCorrect);
+        feedback.classList.toggle('incorrect', !allCorrect);
+    });
+
+    const checkRow = document.createElement('div');
+    checkRow.classList.add('fill-quiz-check');
+    checkRow.append(feedback, checkButton);
+
+    wrapper.appendChild(checkRow);
+    container.appendChild(wrapper);
+}

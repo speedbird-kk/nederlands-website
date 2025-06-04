@@ -1,0 +1,40 @@
+{
+    "fillQuiz": [
+        { "text": "Hoi! " },
+        { "answers": ["Ik ben", "Ik heet"] },
+        { "text": " Julia en ik ben zesentwintig " },
+        { "answers": ["jaar oud"] },
+        { "text": ". " },
+        { "answers": ["Ik kom uit"] },
+        { "text": " Nederland. " },
+        { "answers": ["Ik woon in"] },
+        { "text": " Amsterdam. Ik ben op 15 augustus " },
+        { "answers": ["jarig"] },
+        { "text": ". Aangenaam!" }
+    ],
+    "conversationQuiz": [
+        {
+            "prompt": "Aangenaam!",
+            "instruction": ["Ask \"what is your name?\":", "Demandez « comment tu t'appelles ? » :"],
+            "answers": ["Hoe heet je", "Hoe heet jij"]
+        },
+        {
+            "prompt": "Ik heet Erik.",
+            "instruction": ["Ask \"how old are you?\":", "Demandez « quelle âge as-tu ? » :"],
+            "answers": ["Hoe oud ben je", "Hoe oud ben jij"]
+        },
+        {
+            "prompt": "Ik ben negentien jaar oud.",
+            "instruction": ["Ask \"where do you come from?\":", "Demandez « d'où viens-tu ? » :"],
+            "answers": ["Waar kom je vandaan", "Waar kom jij vandaan"]
+        },
+        {
+            "prompt": "Ik kom uit Nederland.",
+            "instruction": ["Ask \"where do you live?\":", "Demandez « où habites-tu ? » :"],
+            "answers": ["Waar woon je", "Waar woon jij"]
+        },
+        {
+            "prompt": "Ik woon in Utrecht."
+        }
+    ]
+}
