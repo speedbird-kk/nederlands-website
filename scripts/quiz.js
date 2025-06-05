@@ -72,6 +72,12 @@ window.renderInputQuiz = function(containerId, quizData, currentLang) {
             }
         });
 
+        input.addEventListener('keydown', (event) => {
+            if (event.key === 'Enter') {
+                checkButton.click();
+            }
+        });
+
         div.append(input, checkButton, feedback);
         container.appendChild(div);
     });
@@ -172,6 +178,12 @@ window.renderConversationQuiz = function (containerId, quizData, currentLang) {
                 }
             });
 
+            input.addEventListener('keydown', (event) => {
+                if (event.key === 'Enter') {
+                    checkButton.click();
+                }
+            });
+
             inputRow.append(input, checkButton);
             container.append(inputRow, feedback);
         } else {
@@ -207,6 +219,13 @@ window.renderFillQuiz = function(containerId, quizData, currentLang) {
             input.type = 'text';
             input.dataset.answers = JSON.stringify(part.answers);
             inputs.push(input);
+
+            input.addEventListener('keydown', (event) => {
+                if (event.key === 'Enter') {
+                    checkButton.click();
+                }
+            });
+
             wrapper.appendChild(input);
         }
     });
@@ -235,9 +254,14 @@ window.renderFillQuiz = function(containerId, quizData, currentLang) {
             }
         });
 
-        feedback.textContent = allCorrect
-            ? window.quizLabels?.[currentLang]?.correct || 'Correct!'
-            : window.quizLabels?.[currentLang]?.wrong || 'Try again!';
+        if (allCorrect) {
+            checkButton.disabled = true;
+            checkButton.style.opacity = 0.7;
+            feedback.textContent = window.quizLabels?.[currentLang]?.correct || 'Correct!';
+        } else {
+            feedback.textContent = window.quizLabels?.[currentLang]?.wrong || 'Try again!';
+        }
+
         feedback.classList.toggle('correct', allCorrect);
         feedback.classList.toggle('incorrect', !allCorrect);
     });

@@ -21,7 +21,7 @@
         },
         {
             "instruction": ["Ask \"how are you?\":", "Demandez « comment vas-tu » :"],
-            "answers": ["Hoe gaat het met je", "Hoe gaat het"]
+            "answers": ["Hoe gaat het met je", "Hoe gaat het", "Hoe gaat het met jij"]
         },
         {
             "prompt": "Goed. En met jou?",
