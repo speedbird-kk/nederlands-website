@@ -97,6 +97,7 @@ body {
 .table-wrapper {
     overflow-x: auto;
     max-width: 100%;
+    margin-bottom: 1em;
 }
 
 .word-for-word {
@@ -144,7 +145,7 @@ body {
     background-color:lightpink
 }
 
-.question-word {
+.other {
     background-color: lightgray
 }
 

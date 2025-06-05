@@ -25,7 +25,7 @@ Each topic also has a quiz whereby users enter their answers in a form and can c
 Other specific things to work on:
 0. Fix language toggle error on for check button on fill quiz of introductions.html AND edit conversationQuiz function so that if there is no answers listed, it does not show the input box.
 1. Configure inputQuiz to enable multiple possible answers
-2. Make it possible to do two quizzes of the same type on one page (with different id it is possible ? but CSS uses #conversation-quiz, #fill-quiz etc as id's for input.correct styling so this needs fixing)
+2. Make it possible to do two quizzes of the same type on one page (with different id it is possible ? but CSS uses #conversation-quiz, #fill-quiz etc as id's for input.correct styling so this needs fixing, language toggle of the quiz in script.js also uses fixed id for each quiz type...)
 3. Show the "done" message on the last quiz of the site every time once every quiz is done correctly / all input boxes disabled
 4. Add button to put diacritics in the input, specifically ë
 5. Add the "next_topic_btn" message automatically to the end of the json files for every page in topics

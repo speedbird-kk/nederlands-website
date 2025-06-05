@@ -29,7 +29,20 @@
             "answers": ["Goed", "Prima", "Niet zo goed", "Slecht"]
         },
         {
-            "prompt": "Oké, dank je! Doei!",
+            "prompt": [
+                {
+                    "indices": [0, 1],
+                    "text": "Fijn om te horen! Doei!"
+                },
+                {
+                    "indices": [2],
+                    "text": "Ah, wat jammer. Ik hoop dat het beter met je gaat. Doei!"
+                },
+                {
+                    "indices": [3],
+                    "text": "Ah, wat vervelend. Ik hoop dat het beter met je gaat. Doei!"
+                }
+            ],
             "instruction": ["Say \"bye!\" or \"see you!\" to finish:", "Dites « ciao ! » ou « au revoir ! » pour conclure :"],
             "answers": ["Doei", "Tot ziens", "Dag"]
         }

@@ -84,6 +84,7 @@ window.renderConversationQuiz = function (containerId, quizData, currentLang) {
     container.innerHTML = '';
 
     let step = 0;
+    let previousAnswerIndex = null;
 
     function showStep() {
 
@@ -98,8 +99,25 @@ window.renderConversationQuiz = function (containerId, quizData, currentLang) {
         const item = quizData[step];
 
         if (item.prompt) {
+            let promptToShow = '';
+
+            if (typeof item.prompt === 'string') {
+                promptToShow = item.prompt;
+            } else if (Array.isArray(item.prompt)) {
+                for (const option of item.prompt) {
+                    if (option.indices.includes(previousAnswerIndex)) {
+                        promptToShow = option.text;
+                        break;
+                    }
+                }
+                // Fallback if nothing is matched
+                if (!promptToShow && item.prompt[0]) {
+                    promptToShow = item.prompt[0].text;
+                }
+            }
+
             const promptText = document.createElement('p');
-            promptText.textContent = item.prompt;
+            promptText.textContent = promptToShow;
             promptText.classList.add('quiz-prompt');
             container.append(promptText);
         }
@@ -112,46 +130,56 @@ window.renderConversationQuiz = function (containerId, quizData, currentLang) {
             container.append(instruction);
         }
 
-        const inputRow = document.createElement('div');
-        inputRow.classList.add('convo-input-row');
+        if (item.answers && item.answers.length > 0) {
+            const inputRow = document.createElement('div');
+            inputRow.classList.add('convo-input-row');
 
-        const input = document.createElement('input');
-        input.type = 'text';
+            const input = document.createElement('input');
+            input.type = 'text';
 
-        const checkButton = document.createElement('button');
-        checkButton.textContent = window.quizLabels?.[currentLang]?.check || 'Check';
+            const checkButton = document.createElement('button');
+            checkButton.textContent = window.quizLabels?.[currentLang]?.check || 'Check';
 
-        const feedback = document.createElement('span');
-        feedback.classList.add('convo-quiz-feedback');
+            const feedback = document.createElement('span');
+            feedback.classList.add('convo-quiz-feedback');
 
-        checkButton.addEventListener('click', () => {
-            const userInput = normaliseAnswer(input.value);
-            const correctAnswers = item.answers.map(normaliseAnswer);
+            checkButton.addEventListener('click', () => {
+                const userInput = normaliseAnswer(input.value);
+                const correctAnswers = item.answers.map(normaliseAnswer);
 
-            input.classList.remove('correct', 'incorrect');
-            feedback.classList.remove('correct', 'incorrect');
+                input.classList.remove('correct', 'incorrect');
+                feedback.classList.remove('correct', 'incorrect');
 
-            if (correctAnswers.includes(userInput)) {
-                feedback.textContent = window.quizLabels?.[currentLang]?.correct || 'Correct!';
-                feedback.classList.add('correct');
-                input.classList.add('correct');
-                input.disabled = true;
-                checkButton.disabled = true;
-                checkButton.style.opacity = 0.7;
+                const matchedIndex = correctAnswers.findIndex(ans => ans === userInput);
 
-                setTimeout(() => {
-                    step++;
-                    showStep();
-                }, 500);
-            } else {
-                feedback.textContent = window.quizLabels?.[currentLang]?.wrong || 'Try again!';
-                feedback.classList.add('incorrect');
-                input.classList.add('incorrect');
-            }
-        });
+                if (matchedIndex !== -1) {
+                    previousAnswerIndex = matchedIndex;
+                    feedback.textContent = window.quizLabels?.[currentLang]?.correct || 'Correct!';
+                    feedback.classList.add('correct');
+                    input.classList.add('correct');
+                    input.disabled = true;
+                    checkButton.disabled = true;
+                    checkButton.style.opacity = 0.7;
 
-        inputRow.append(input, checkButton);
-        container.append(inputRow, feedback);
+                    setTimeout(() => {
+                        step++;
+                        showStep();
+                    }, 500);
+                } else {
+                    feedback.textContent = window.quizLabels?.[currentLang]?.wrong || 'Try again!';
+                    feedback.classList.add('incorrect');
+                    input.classList.add('incorrect');
+                }
+            });
+
+            inputRow.append(input, checkButton);
+            container.append(inputRow, feedback);
+        } else {
+            setTimeout(() => {
+                step++;
+                showStep();
+            }, 1000);
+        }
     }
 
     showStep();

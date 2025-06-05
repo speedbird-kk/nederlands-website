@@ -50,6 +50,7 @@ function setLanguage(lang) {
         window.quizLabelsReady.then(() => {
             window.renderInputQuiz('input-quiz', window.quizDataCache.inputQuiz, window.currentLang);
             window.renderConversationQuiz('conversation-quiz', window.quizDataCache.conversationQuiz, window.currentLang);
+            window.renderFillQuiz('fill-quiz', window.quizDataCache.fillQuiz, window.currentLang);
         });
     }
 }

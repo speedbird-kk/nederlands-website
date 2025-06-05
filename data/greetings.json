@@ -35,6 +35,35 @@
         "bad": "Bad",
         "and": "And you?",
 
+        "desc_4": "If you ask \"hoe gaat het met je?\" and the other person responds, here are some things you can say to them depending on their response",
+
+        "dutch_3": "Dutch",
+        "lang_3": "English",
+        "nice": "That's nice!",
+        "hear": "Nice to hear!",
+        "shame": "That's a shame.",
+        "unfortunate": "That's unfortunate.",
+
+        "bonus": "Bonus:",
+        "desc_5": "A good phrase to remember is \"",
+        "desc_6": "\" which means \"I hope that...\" For example, to wish someone a nice day, you can say:",
+        "desc_7": "which means \"I hope you have a nice day.\" But you will also often hear the shortened version, \"",
+        "desc_8": "\" as well. Otherwise, if someone is not doing well and you want to wish them well, you can say:",
+        "desc_9": "which literally translates to:",
+
+        "i": "I",
+        "hope": "hope",
+        "that": "that",
+        "it_2": "it",
+        "better": "better",
+        "with_2": "with",
+        "you_2": "you",
+        "goes_2": "goes.",
+
+        "desc_10": "If you are curious about this kind of sentence structure which is different from English, you can check out the ",
+        "grammar": "grammar page",
+        "desc_11": " later.",
+
         "instruction_1": "How would you greet someone at each time of the day?",
         "instruction_2": "Great! Let's have a conversation. Answer everything with the words and phrases you just learned.",
 
@@ -76,6 +105,35 @@
         "not": "Pas très bien",
         "bad": "Mal",
         "and": "Et toi ?",
+
+        "desc_4": "Si vous demandez « hoe gaat het met je ? » et que l'autre personne répond, voici quelques phrases que vous pouvez lui dire en fonction de sa réponse.",
+
+        "dutch_3": "Néerlandais",
+        "lang_3": "Français",
+        "nice": "C'est sympa !",
+        "hear": "Heureux de l'entendre !",
+        "shame": "C'est dommage.",
+        "unfortunate": "C'est regrettable.",
+
+        "bonus": "Bonus :",
+        "desc_5": "Une bonne expression à retenir est « ",
+        "desc_6": " » qui signifie « J'espère que... ». Par exemple, pour souhaiter une bonne journée à quelqu'un, vous pouvez dire :",
+        "desc_7": "ce qui signifie « J'espère que tu passes une bonne journée. » Mais vous entendrez aussi souvent la version raccourcie « ",
+        "desc_8": " » également. Sinon, si quelqu'un ne va pas bien et que vous souhaitez lui montrer votre soutien, vous pouvez dire :",
+        "desc_9": "ce qui se traduit littéralement par :",
+
+        "i": "J'",
+        "hope": "espère",
+        "that": "que",
+        "it_2": "ça",
+        "better": "mieux",
+        "with_2": "avec",
+        "you_2": "toi",
+        "goes_2": "va.",
+
+        "desc_10": "Si vous êtes curieux de ce type de structure de phrase, qui est différente du français, vous pouvez consulter la ",
+        "grammar": "page de grammaire",
+        "desc_11": " plus tard.",
 
         "instruction_1": "Comment salueriez-vous quelqu'un à chaque moment de la journée ?",
         "instruction_2": "Super ! Ayez une conversation. Répondez uniquement avec les mots et expressions que vous venez d'apprendre.",

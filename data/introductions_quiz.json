@@ -16,10 +16,19 @@
         {
             "prompt": "Aangenaam!",
             "instruction": ["Ask \"what is your name?\":", "Demandez « comment tu t'appelles ? » :"],
-            "answers": ["Hoe heet je", "Hoe heet jij"]
+            "answers": ["Hoe heet je", "Hoe heet jij", "Wat is jouw naam"]
         },
         {
-            "prompt": "Ik heet Erik.",
+            "prompt": [
+                {
+                    "indices": [0, 1],
+                    "text": "Ik heet Erik."
+                },
+                {
+                    "indices": [2],
+                    "text": "Mijn naam is Erik Jansen."
+                }
+            ],
             "instruction": ["Ask \"how old are you?\":", "Demandez « quelle âge as-tu ? » :"],
             "answers": ["Hoe oud ben je", "Hoe oud ben jij"]
         },

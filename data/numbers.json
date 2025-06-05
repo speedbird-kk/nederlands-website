@@ -20,7 +20,8 @@
         "seven": "seven",
 
         "desc_4": "Note: Typically, Dutch numbers are written without hyphens.In this case, however, if the units end with the letter \"e\" (\"twee\", \"drie\"), then \"en\" must be written as \"ën\" with two dots above the \"e\". In the above table, \"twee-en-vijftig\" would become \"tweeënvijftig\".",
-        "desc_5": "Finally, 100 in Dutch is ",
+        "desc_5": "Finally, 100 in Dutch is \"",
+        "close_quotation": "\".",
 
         "instruction_1": "Use the words and rules you just learned to write out the following numbers in Dutch. (It is not necessary to add hyphens or diacritics for this quiz.)",
 
@@ -48,7 +49,8 @@
         "seven": "sept",
 
         "desc_4": "Remarque : En néerlandais, les nombres sont généralement écrits sans tirets. Cependant, si les unités se terminent par la lettre « e » (comme dans « twee », « drie »), alors « en » doit s'écrire « ën », avec deux points sur le « e ». Dans ce cas, « twee-en-vijftig » devient « tweeënvijftig ».",
-        "desc_5": "Enfin, 100 en néerlandais se dit ",
+        "desc_5": "Enfin, 100 en néerlandais se dit « ",
+        "close_quotation": " ».",
 
         "instruction_1": "Utilisez les mots et les règles que vous venez d'apprendre pour écrire les nombres suivants en néerlandais. (Il n'est pas nécessaire d'ajouter des traits d'union ou des signes diacritiques pour ce quiz.)",
 
