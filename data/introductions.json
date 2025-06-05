@@ -18,7 +18,14 @@
 
         "desc_1": "Typically, \"Ik heet...\" is used to introduce our first names while \"Mijn naam is...\" is for full names or surnames.",
         "desc_2": "Here are the questions you can ask to get to know someone. The order of the questions in the table below correspond to their respective answers given in the above table.",
-        "desc_3": "Finally, this is a good word for saying \"nice to meet you\" when you meet someone new:\"", 
+        "desc_3": "Finally, this is a good word for saying \"nice to meet you\" when you meet someone new:", 
+        "desc_4": "Alternatively, you can also say:",
+        "desc_5": "which literally translates to:",
+
+        "nice": "Nice",
+        "you": "you",
+        "to": "to",
+        "meet": "meet!",
 
         "dutch_2": "Dutch",
         "lang_2": "English",
@@ -56,6 +63,13 @@
         "desc_1": "En général, « Ik heet... » est utilisé pour donner son prénom, tandis que « Mijn naam is... » est utilisé pour le nom complet ou le nom de famille.",
         "desc_2": "Voici les questions que vous pouvez poser pour apprendre à connaître quelqu'un. L'ordre des questions dans le tableau ci-dessous correspond à celui des réponses données dans le tableau ci-dessus.",
         "desc_3": "Enfin, voici un bon mot à utiliser pour dire « enchanté•e » lorsque vous rencontrez quelqu'un pour la première fois :",
+        "desc_4": "Sinon, vous pouvez aussi dire :",
+        "desc_5": "ce qui se traduit littéralement par :",
+
+        "nice": "Sympa",
+        "you": "te",
+        "to": "de",
+        "meet": "recontrer!",
 
         "dutch_2": "Néerlandais",
         "lang_2": "Français",
