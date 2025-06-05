@@ -1,0 +1,52 @@
+/* Venn Diagram */
+.venn-universe {
+    position: relative;
+    padding: 1em;
+    background: #f5f5f5;
+    border-radius: 25px;
+    border: 1px solid #ccc;
+    max-width: 900px;
+    margin: 2em auto;
+}
+
+.venn-title {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 1em;
+}
+
+.venn-diagram {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.venn-region {
+    position: absolute;
+    border-radius: 25px;
+    opacity: 0.5;
+    border: 1px solid #999;
+    padding: 5px;
+}
+
+.venn-label {
+    position: absolute;
+    top: -1.2em;
+    left: 0;
+    font-size: 0.85em;
+    font-weight: bold;
+}
+
+.venn-item {
+    position: absolute;
+    background: #fff;
+    padding: 2px 5px;
+    font-size: 0.8em;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    transform: translate(-50%, -50%);
+    z-index: 5;
+}

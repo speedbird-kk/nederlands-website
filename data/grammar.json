@@ -1,9 +1,21 @@
 {
     "en": {
-        "head_title": "Grammar"
+        "head_title": "Grammar",
+
+        "title": "Grammar",
+        "intro": "Click on one of the topics below to learn grammar concepts!",
+        "contents_title": "Table of Contents",
+
+        "content_1": "Regular verb conjugations"
     },
 
     "fr": {
-        "head_title": "Grammaire"
+        "head_title": "Grammaire",
+
+        "title": "Grammaire",
+        "intro": "Cliquez sur un sujet ci-dessous pour commencer à apprendre des concepts grammaticaux!",
+        "contents_title": "Table des Matières",
+
+        "content_1": "Conjugaisons des verbes réguliers"
     }
 }

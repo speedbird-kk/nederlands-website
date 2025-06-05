@@ -1,0 +1,27 @@
+{
+    "en": {
+        "dutch": "Dutch",
+        "lang": "English",
+        "pronouns": [
+            "Ik",
+            "Jij / Je / U",
+            "Hij / Zij / Het",
+            "Wij / We",
+            "Jullie",
+            "Zij / Ze"
+        ]
+    },
+
+    "fr": {
+        "dutch": "Néerlandais",
+        "lang": "Français",
+        "pronouns": [
+            "Ik",
+            "Jij / Je / U",
+            "Hij / Zij / Het",
+            "Wij / We",
+            "Jullie",
+            "Zij / Ze"
+        ]
+    }
+}

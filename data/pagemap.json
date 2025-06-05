@@ -5,5 +5,7 @@
 
     "numbers": "nav_vocab",
     "greetings": "nav_vocab",
-    "introductions": "nav_vocab"
+    "introductions": "nav_vocab",
+
+    "conjugations": "nav_grammar"
 }

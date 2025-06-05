@@ -272,4 +272,4 @@ window.renderFillQuiz = function(containerId, quizData, currentLang) {
 
     wrapper.appendChild(checkRow);
     container.appendChild(wrapper);
-}
+};

@@ -1,0 +1,61 @@
+// table.js
+// contains table templates to reuse
+
+window.tableLabelsReady = fetch('../../data/table_labels.json')
+    .then(response => response.json())
+    .then(data => {
+        window.tableLabels = data;
+    });
+
+window.renderTranslationTable = function(containerId, tableData, currentLang) {
+    const container = document.getElementById(containerId);
+    if (!container) return;
+    container.innerHTML = '';
+
+    const table = document.createElement('table');
+    table.classList.add('translation-table');
+
+    const header = document.createElement('thead');
+    const headerRow = document.createElement('tr');
+    const headerDutch = document.createElement('th');
+    const headerLang = document.createElement('th');
+    headerDutch.textContent = window.tableLabels?.[currentLang]?.dutch || 'Dutch';
+    headerLang.textContent = window.tableLabels?.[currentLang]?.lang || 'Translation';
+
+    headerRow.append(headerDutch, headerLang);
+    header.appendChild(headerRow);
+    table.appendChild(header);
+
+    const body = document.createElement('tbody');
+
+    const terms = tableData.en[`${containerId}-dutch`];
+    const translations = tableData?.[currentLang]?.[`${containerId}-lang`];
+
+    terms.forEach((term, i) => {
+        const row = document.createElement('tr');
+        const rowDutch = document.createElement('td');
+        const rowLang = document.createElement('td');
+        rowDutch.textContent = term || '';
+        rowLang.textContent = translations[i] || '';
+
+        row.append(rowDutch, rowLang);
+        body.append(row);
+    });
+
+    table.appendChild(body);
+    container.appendChild(table);
+};
+
+window.renderSimpleConjugationTable = function(containerId, tableData, currentLang) {
+    const container = document.getElementById(containerId);
+    if (!container) return;
+    container.innerHTML = '';
+    container.classList.add('conjugation-table-simple');
+};
+
+window.renderFullConjugationTable = function(containerId, tableData, currentLang) {
+    const container = document.getElementById(containerId);
+    if (!container) return;
+    container.innerHTML = '';
+    container.classList.add('conjugation-table-full');
+};
