@@ -10,10 +10,24 @@
 
         "am": "I am...",
         "name": "My name is...",
+        "name_2": "My name is...",
         "age": "I am... years old",
         "from": "I come from...",
         "live": "I live in...",
         "birthday": "My birthday is on...",
+
+        "desc_1": "Typically, \"Ik heet...\" is used to introduce our first names while \"Mijn naam is...\" is for full names or surnames.",
+        "desc_2": "Here are the questions you can ask to get to know someone. The order of the questions in the table below correspond to their respective answers given in the above table.", 
+
+        "dutch_2": "Dutch",
+        "lang_2": "English",
+        "qam": "Who are you?",
+        "qname": "What is your name?",
+        "qname_2": "What is your name?",
+        "qage": "How old are you?",
+        "qfrom": "Where are you from?",
+        "qlive": "Where do you live?",
+        "qbirthday": "When is your birthday",
 
         "instruction_1": "Fill in the blanks to complete the introduction:",
         "instruction_2": "Let's have a conversation by asking questions you just learned to get to know somebody!",
@@ -25,6 +39,35 @@
         "head_title": "Présentations",
 
         "title": "Vous présenter",
-        "intro": "Voici quelques phrases courantes à utiliser lorsque vous vous présentez en néerlandais !"
+        "intro": "Voici quelques phrases courantes à utiliser lorsque vous vous présentez en néerlandais !",
+
+        "dutch": "Néerlandais",
+        "lang": "Français",
+
+        "am": "Je suis...",
+        "name": "Je m'appelle...",
+        "name_2": "Je m'appelle...",
+        "age": "J'ai... ans",
+        "from": "Je viens de...",
+        "live": "J'habite à...",
+        "birthday": "Mon anniversaire est le...",
+
+        "desc_1": "En général, « Ik heet... » est utilisé pour donner son prénom, tandis que « Mijn naam is... » est utilisé pour le nom complet ou le nom de famille.",
+        "desc_2": "Voici les questions que vous pouvez poser pour apprendre à connaître quelqu'un. L'ordre des questions dans le tableau ci-dessous correspond à celui des réponses données dans le tableau ci-dessus.",
+
+        "dutch_2": "Néerlandais",
+        "lang_2": "Français",
+        "qam": "Qui es-tu ?",
+        "qname": "Comment tu t'appelles ?",
+        "qname_2": "Comment tu t'appelles ?",
+        "qage": "Quel âge as-tu ?",
+        "qfrom": "D'où viens-tu ?",
+        "qlive": "Où habites-tu ?",
+        "qbirthday": "Quand est ton anniversaire ?",
+
+        "instruction_1": "Complétez les phrases pour faire une présentation :",
+        "instruction_2": "Engagez une conversation en posant les questions que vous venez d'apprendre pour mieux connaître quelqu'un :",
+
+        "next_topic_btn": "Sujet suivant"
     }
 }
