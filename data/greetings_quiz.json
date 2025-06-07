@@ -1,5 +1,5 @@
 {
-    "inputQuiz": [
+    "time-of-day": [
         {
             "image": "../../images/morning.png",
             "answer": "Goedemorgen"
@@ -13,7 +13,7 @@
             "answer": "Goedenavond"
         }
     ],
-    "conversationQuiz": [
+    "greetings-conversation": [
         {
             "prompt": "Hoi!",
             "instruction": ["Say \"hi\" back:", "Dites « salut » en retour :"],
@@ -21,7 +21,7 @@
         },
         {
             "instruction": ["Ask \"how are you?\":", "Demandez « comment vas-tu » :"],
-            "answers": ["Hoe gaat het met je", "Hoe gaat het", "Hoe gaat het met jij"]
+            "answers": ["Hoe gaat het met je", "Hoe gaat het", "Hoe gaat het met jij", "Hoe gaat het met jou"]
         },
         {
             "prompt": "Goed. En met jou?",

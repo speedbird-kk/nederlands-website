@@ -11,7 +11,8 @@
 
     <nav id="navbar"></nav>
 
-    <div id="test-table"></div>
+    <div class="translation-table-container" id="sample-table"></div>
+    <div class="translation-table-container" id="test-table"></div>
 
     <div id="next_topic_wrapper" class="next-topic">
       <a class="next-button" id="next_topic_btn"></a>
@@ -29,7 +30,8 @@
       Promise.all([window.tableLabelsReady, tableDataPromise])
         .then(([_, tableData]) => {
             window.tableDataCache = tableData;
-            window.renderTranslationTable('test-table', tableData, window.currentLang);
+            window.renderTranslationTable('sample-table', tableData, window.currentLang);
+            window.renderTranslationTable('test-table', tableData,window.currentLang);
         });
       });
     </script>

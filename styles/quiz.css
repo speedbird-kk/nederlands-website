@@ -3,7 +3,7 @@
 }
 
 /* Input Quiz */
-#input-quiz {
+.input-quiz {
   margin-left: 2rem;
   margin-top: 2rem;
 }
@@ -66,7 +66,7 @@
 }
 
 /* Conversation Quiz */
-#conversation-quiz {
+.conversation-quiz {
   margin: 2rem auto;
   padding: 1.5rem;
   max-width: calc(var(--main-body-width) - 100px);
@@ -105,7 +105,7 @@
   flex-wrap: wrap;
 }
 
-#conversation-quiz input[type="text"] {
+.conversation-quiz input[type="text"] {
   font-size: 1.1em;
   padding: 0.4rem;
   border: 2px solid var(--form-border-colour);
@@ -117,15 +117,15 @@
   margin-top: 0.5rem;
 }
 
-#conversation-quiz input.correct {
+.conversation-quiz input.correct {
   border-color: green;
 }
 
-#conversation-quiz input.incorrect {
+.conversation-quiz input.incorrect {
   border-color: red;
 }
 
-#conversation-quiz button {
+.conversation-quiz button {
   padding: 0.5rem 1rem;
   font-size: 1rem;
   background-color: var(--alt-btn-colour);
@@ -134,7 +134,7 @@
   border-radius: 5px;
 }
 
-#conversation-quiz button:hover {
+.conversation-quiz button:hover {
   background-color: var(--hover-alt-btn-colour);
 }
 
@@ -180,7 +180,7 @@
   gap: 0.1rem;
 }
 
-#fill-quiz input[type="text"] {
+.fill-quiz input[type="text"] {
   font-size: 1.1em;
   padding: 0.4rem;
   border: 2px solid var(--form-border-colour);
@@ -225,10 +225,10 @@
   color: red;
 }
 
-#fill-quiz input.correct {
+.fill-quiz input.correct {
   border-color: green;
 }
 
-#fill-quiz input.incorrect {
+.fill-quiz input.incorrect {
   border-color: red;
 }

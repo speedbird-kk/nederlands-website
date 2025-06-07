@@ -5,44 +5,72 @@
         "title": "Greetings",
         "intro": "Here are some popular words and phrases you can use to greet someone in Dutch!",
 
-        "dutch": "Dutch",
-        "lang": "English",
-        "hello": "Hello",
-        "morning": "Good morning",
-        "afternoon": "Good afternoon",
-        "evening": "Good evening",
-        "hi": "Hi",
-        "bye": "Bye",
-        "see_you": "See you later",
-        "thanks": "Thank you",
+        "greetings-table-dutch": [
+            "Hallo",
+            "Goedemorgen",
+            "Goedemiddag",
+            "Goedenavond",
+            "Hoi",
+            "Doei",
+            "Tot ziens",
+            "Dank je"
+        ],
+        "greetings-table-lang": [
+            "Hello",
+            "Good morning",
+            "Good afternoon",
+            "Good evening",
+            "Hi",
+            "Bye",
+            "See you later",
+            "Thank you"
+        ],
 
         "desc_1": "To ask somebody \"How are you ?\" you can say:",
         "desc_2": "which literally translates to:",
 
-        "how": "How ",
-        "goes": "goes ",
-        "it": "it ",
-        "with": "with ",
-        "you": "you?",
+        "hoe-gaat-dutch": [
+            {"Hoe": "other"},
+            {"gaat": "verb"},
+            {"het": "noun"},
+            {"met": "preposition"},
+            {"je": "noun"}
+        ],
+        "hoe-gaat-lang": [
+            "How", "goes", "it", "with", "you?"
+        ],
 
         "desc_3": "To respond, you can say:",
 
-        "dutch_2": "Dutch",
-        "lang_2": "English",
-        "good": "Good",
-        "fine": "Fine",
-        "not": "Not so good",
-        "bad": "Bad",
-        "and": "And you?",
+        "responses-table-dutch": [
+            "Goed",
+            "Prima",
+            "Niet zo goed",
+            "Slecht",
+            "En met jou?"
+        ],
+        "responses-table-lang": [
+            "Good",
+            "Fine",
+            "Not so good",
+            "Bad",
+            "And you?"
+        ],
 
         "desc_4": "If you ask \"hoe gaat het met je?\" and the other person responds, here are some things you can say to them depending on their response:",
 
-        "dutch_3": "Dutch",
-        "lang_3": "English",
-        "nice": "That's nice!",
-        "hear": "Nice to hear!",
-        "shame": "That's a shame.",
-        "unfortunate": "That's unfortunate.",
+        "reactions-table-dutch": [
+            "Wat leuk",
+            "Fijn om te horen!",
+            "Wat jammer.",
+            "Wat vervelend."
+        ],
+        "reactions-table-lang": [
+            "That's nice!",
+            "Nice to hear!",
+            "That's a shame.",
+            "That's unfortunate"
+        ],
 
         "bonus": "Bonus:",
         "desc_5": "A good phrase to remember is \"",
@@ -51,14 +79,19 @@
         "desc_8": "\". Otherwise, if someone is not doing well and you want to wish them well, you can say:",
         "desc_9": "which literally translates to:",
 
-        "i": "I",
-        "hope": "hope",
-        "that": "that",
-        "it_2": "it",
-        "better": "better",
-        "with_2": "with",
-        "you_2": "you",
-        "goes_2": "goes.",
+        "ik-hoop-dutch": [
+            {"Ik": "noun"},
+            {"hoop": "verb"},
+            {"dat": "other"},
+            {"het": "noun"},
+            {"beter": "adjective"},
+            {"met": "preposition"},
+            {"je": "noun"},
+            {"gaat.": "verb"}
+        ],
+        "ik-hoop-lang": [
+            "I", "hope", "that", "it", "better", "with", "you", "goes."
+        ],
 
         "desc_10": "If you are curious about this kind of sentence structure which is different from English, you can check out the ",
         "grammar": "grammar page",
@@ -76,19 +109,23 @@
         "title": "Salutations",
         "intro": "Voici quelques mots et expressions couramment utilisés pour saluer quelqu'un en néerlandais !",
 
-        "dutch": "Néerlandais",
-        "lang": "Français",
-        "hello": "Bonjour / Salut",
-        "morning": "Bonjour",
-        "afternoon": "Bon après-midi",
-        "evening": "Bonsoir",
-        "hi": "Salut",
-        "bye": "Salut / Ciao",
-        "see_you": "Au revoir",
-        "thanks": "Merci",
+        "greetings-table-lang": [
+            "Bonjour / Salut",
+            "Bonjour",
+            "Bon après-midi",
+            "Bonsoir",
+            "Salut",
+            "Salut / Ciao",
+            "Au revoir",
+            "Merci"
+        ],
 
         "desc_1": "Pour demander à quelqu'un « Comment vas-tu ? », vous pouvez dire :",
         "desc_2": "qui se traduit littéralement par :",
+
+        "hoe-gaat-lang": [
+            "Comment ", "va-", "t-il ", "avec ", "toi ?"
+        ],
 
         "how": "Comment ",
         "goes": "va-",
@@ -98,22 +135,22 @@
 
         "desc_3": "Pour répondre, vous pouvez dire :",
 
-        "dutch_2": "Néerlandais",
-        "lang_2": "Français",
-        "good": "Bien",
-        "fine": "Très bien",
-        "not": "Pas très bien",
-        "bad": "Mal",
-        "and": "Et toi ?",
+        "responses-table-lang": [
+            "Bien",
+            "Très bien",
+            "Pas très bien",
+            "Mal",
+            "Et toi ?"
+        ],
 
         "desc_4": "Si vous demandez « hoe gaat het met je ? » et que l'autre personne répond, voici quelques phrases que vous pouvez lui dire en fonction de sa réponse :",
 
-        "dutch_3": "Néerlandais",
-        "lang_3": "Français",
-        "nice": "C'est sympa !",
-        "hear": "Heureux de l'entendre !",
-        "shame": "C'est dommage.",
-        "unfortunate": "C'est regrettable.",
+        "reactions-table-lang": [
+            "C'est sympa !",
+            "Heureux de l'entendre !",
+            "C'est dommage.",
+            "C'est regrettable."
+        ],
 
         "bonus": "Bonus :",
         "desc_5": "Une bonne expression à retenir est « ",
@@ -122,14 +159,9 @@
         "desc_8": " ». Sinon, si quelqu'un ne va pas bien et que vous souhaitez lui montrer votre soutien, vous pouvez dire :",
         "desc_9": "ce qui se traduit littéralement par :",
 
-        "i": "J'",
-        "hope": "espère",
-        "that": "que",
-        "it_2": "ça",
-        "better": "mieux",
-        "with_2": "avec",
-        "you_2": "toi",
-        "goes_2": "va.",
+        "ik-hoop-lang": [
+            "J'", "espère", "que", "ça", "mieux", "avec", "toi", "va."
+        ],
 
         "desc_10": "Si vous êtes curieux de ce type de structure de phrase, qui est différente du français, vous pouvez consulter la ",
         "grammar": "page de grammaire",

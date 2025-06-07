@@ -18,6 +18,8 @@ function setLanguage(lang) {
         fetch(navbarjsonPath).then(response => response.json())
     ])
     .then(([pageData, navbarData]) => {
+        window.pageDataCache = pageData;
+
         const translations = {
             ...navbarData[lang],
             ...pageData[lang]
@@ -25,10 +27,8 @@ function setLanguage(lang) {
 
         Object.keys(translations).forEach(id => {
             const element = document.getElementById(id);
-            if (!element) {
-                console.warn(`No element with id: ${id}`);
-                return;
-            }
+
+            if (!element) return;
 
             const transSpan = element?.querySelector('.trans');
             const icon = element?.querySelector('.icon');
@@ -44,16 +44,61 @@ function setLanguage(lang) {
                 element.textContent = translations[id];
             }
         });
+
+        const tableTypes = [
+            {
+                class: '.translation-table-container',
+                render: window.renderTranslationTable
+            },
+            {
+                class: '.word-for-word-table-container',
+                render: window.renderWordForWordTable
+            }
+        ];
+
+        // Ensure tableLabels loaded and render all table types
+        if(window.tableLabels) {
+            tableTypes.forEach(({ class: className, render }) => {
+                document.querySelectorAll(className).forEach(container => {
+                    const tableId = container.id;
+                    render(tableId, window.pageDataCache, window.currentLang);
+                });
+            });
+        } else {
+            window.tableLabelsReady.then(() => {
+                tableTypes.forEach(({ class: className, render }) => {
+                    document.querySelectorAll(className).forEach(container => {
+                        const tableId = container.id;
+                        render(tableId, window.pageDataCache, window.currentLang);
+                    });
+                });
+            });
+        }
     });
 
-    if (window.quizDataCache && window.quizLabelsReady) {
-        window.quizLabelsReady.then(() => {
-            window.renderInputQuiz('input-quiz', window.quizDataCache.inputQuiz, window.currentLang);
-            window.renderConversationQuiz('conversation-quiz', window.quizDataCache.conversationQuiz, window.currentLang);
-            window.renderFillQuiz('fill-quiz', window.quizDataCache.fillQuiz, window.currentLang);
+    const quizTypes = [
+        {
+            class: '.input-quiz',
+            render: window.renderInputQuiz
+        },
+        {
+            class: '.conversation-quiz',
+            render: window.renderConversationQuiz
+        },
+        {
+            class: '.fill-quiz',
+            render: window.renderFillQuiz
+        }
+    ];
+
+    quizTypes.forEach(({ class: className, render }) => {
+        document.querySelectorAll(className).forEach(container => {
+            const quizId = container.id;
+            render(quizId, window.quizDataCache[quizId], window.currentLang);
         });
-    }
+    });
 }
+
 
 // Load navbar.html into #navbar
 fetch(navbarPath)

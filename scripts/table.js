@@ -28,8 +28,8 @@ window.renderTranslationTable = function(containerId, tableData, currentLang) {
 
     const body = document.createElement('tbody');
 
-    const terms = tableData.en[`${containerId}-dutch`];
-    const translations = tableData?.[currentLang]?.[`${containerId}-lang`];
+    const terms = tableData.en[`${containerId}-dutch`] || [];
+    const translations = tableData?.[currentLang]?.[`${containerId}-lang`] || [];
 
     terms.forEach((term, i) => {
         const row = document.createElement('tr');
@@ -43,6 +43,51 @@ window.renderTranslationTable = function(containerId, tableData, currentLang) {
     });
 
     table.appendChild(body);
+    container.appendChild(table);
+};
+
+window.renderWordForWordTable = function(containerId, tableData, currentLang) {
+    const container = document.getElementById(containerId);
+    if (!container) return;
+    container.innerHTML = '';
+    container.classList.add('table-wrapper');
+
+    const table = document.createElement('table');
+    table.classList.add('word-for-word');
+
+    const dutchRow = document.createElement('tr');
+    const langRow = document.createElement('tr');
+
+    const words = tableData.en[`${containerId}-dutch`] || [];
+    const classes = [];
+
+    words.forEach(word => {
+        const [key, value] = Object.entries(word)[0];
+        classes.push(value);
+
+        const data = document.createElement('td');
+        const span = document.createElement('span');
+        span.textContent = key;
+        span.classList.add(value);
+
+        data.appendChild(span);
+        dutchRow.appendChild(data);
+    });
+ 
+    const translations = tableData?.[currentLang]?.[`${containerId}-lang`] || [];
+
+    translations.forEach((translation, i) => {
+        const data = document.createElement('td');
+        const span = document.createElement('span');
+        span.textContent = translation;
+        span.classList.add(classes[i]);
+
+        data.appendChild(span);
+        langRow.appendChild(data);
+    });
+
+    table.appendChild(dutchRow);
+    table.appendChild(langRow);
     container.appendChild(table);
 };
 
