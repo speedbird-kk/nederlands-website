@@ -5,37 +5,60 @@
         "title": "Introducing yourself",
         "intro": "Here are some popular phrases to use when introducing yourself in Dutch!",
 
-        "dutch": "Dutch",
-        "lang": "English",
-
-        "am": "I am...",
-        "name": "My name is...",
-        "name_2": "My name is...",
-        "age": "I am... years old",
-        "from": "I come from...",
-        "live": "I live in...",
-        "birthday": "My birthday is on...",
+        "intro-answering-dutch": [
+            "Ik ben...",
+            "Ik heet...",
+            "Mijn naam is...",
+            "Ik ben... jaar oud",
+            "Ik kom uit...",
+            "Ik woon in...",
+            "Ik ben op... jarig"
+        ],
+        "intro-answering-lang": [
+            "I am...",
+            "My name is...",
+            "My name is...",
+            "I am... years old",
+            "I come from...",
+            "I live in...",
+            "My birthday is on..."
+        ],
 
         "desc_1": "Typically, \"Ik heet...\" is used to introduce our first names while \"Mijn naam is...\" is for full names or surnames.",
         "desc_2": "Here are the questions you can ask to get to know someone. The order of the questions in the table below correspond to their respective answers given in the above table.",
+        
+        "intro-questioning-dutch": [
+            "Wie ben je?",
+            "Hoe heet je",
+            "Wat is jouw naam?",
+            "Hoe oud ben je?",
+            "Waar kom je vandaan?",
+            "Waar woon je?",
+            "Wanneer ben je jarig?"
+        ],
+        "intro-questioning-lang": [
+            "Who are you?",
+            "What is your name?",
+            "What is your name?",
+            "How old are you?",
+            "Where are you from?",
+            "Where do you live?",
+            "When is your birthday"
+        ],
+        
         "desc_3": "Finally, this is a good word for saying \"nice to meet you\" when you meet someone new:", 
         "desc_4": "Alternatively, you can also say:",
         "desc_5": "which literally translates to:",
 
-        "nice": "Nice",
-        "you": "you",
-        "to": "to",
-        "meet": "meet!",
-
-        "dutch_2": "Dutch",
-        "lang_2": "English",
-        "qam": "Who are you?",
-        "qname": "What is your name?",
-        "qname_2": "What is your name?",
-        "qage": "How old are you?",
-        "qfrom": "Where are you from?",
-        "qlive": "Where do you live?",
-        "qbirthday": "When is your birthday",
+        "leuk-je-dutch": [
+            {"Leuk": "adjective"},
+            {"je": "noun"},
+            {"te": "other"},
+            {"ontmoeten!": "verb"}
+        ],
+        "leuk-je-lang": [
+            "Nice", "you", "to", "meet!"
+        ],
 
         "instruction_1": "Fill in the blanks to complete the introduction:",
         "instruction_2": "Let's have a conversation by asking questions you just learned to get to know somebody!",
@@ -49,37 +72,36 @@
         "title": "Vous présenter",
         "intro": "Voici quelques phrases courantes à utiliser lorsque vous vous présentez en néerlandais !",
 
-        "dutch": "Néerlandais",
-        "lang": "Français",
-
-        "am": "Je suis...",
-        "name": "Je m'appelle...",
-        "name_2": "Je m'appelle...",
-        "age": "J'ai... ans",
-        "from": "Je viens de...",
-        "live": "J'habite à...",
-        "birthday": "Mon anniversaire est le...",
+        "intro-answering-lang": [
+            "Je suis...",
+            "Je m'appelle...",
+            "Je m'appelle...",
+            "J'ai... ans",
+            "Je viens de...",
+            "J'habite à...",
+            "Mon anniversaire est le..."
+        ],
 
         "desc_1": "En général, « Ik heet... » est utilisé pour donner son prénom, tandis que « Mijn naam is... » est utilisé pour le nom complet ou le nom de famille.",
         "desc_2": "Voici les questions que vous pouvez poser pour apprendre à connaître quelqu'un. L'ordre des questions dans le tableau ci-dessous correspond à celui des réponses données dans le tableau ci-dessus.",
+        
+        "intro-questioning-lang": [
+            "Qui es-tu ?",
+            "Comment tu t'appelles ?",
+            "Comment tu t'appelles ?",
+            "Quel âge as-tu ?",
+            "D'où viens-tu ?",
+            "Où habites-tu ?",
+            "Quand est ton anniversaire ?"
+        ],
+        
         "desc_3": "Enfin, voici un bon mot à utiliser pour dire « enchanté•e » lorsque vous rencontrez quelqu'un pour la première fois :",
         "desc_4": "Sinon, vous pouvez aussi dire :",
         "desc_5": "ce qui se traduit littéralement par :",
 
-        "nice": "Sympa",
-        "you": "te",
-        "to": "de",
-        "meet": "recontrer!",
-
-        "dutch_2": "Néerlandais",
-        "lang_2": "Français",
-        "qam": "Qui es-tu ?",
-        "qname": "Comment tu t'appelles ?",
-        "qname_2": "Comment tu t'appelles ?",
-        "qage": "Quel âge as-tu ?",
-        "qfrom": "D'où viens-tu ?",
-        "qlive": "Où habites-tu ?",
-        "qbirthday": "Quand est ton anniversaire ?",
+        "leuk-je-lang": [
+            "Sympa", "te", "de", "rencontrer !"
+        ],
 
         "instruction_1": "Complétez les phrases pour faire une présentation :",
         "instruction_2": "Engagez une conversation en posant les questions que vous venez d'apprendre pour mieux connaître quelqu'un :",
