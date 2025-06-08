@@ -1,7 +1,7 @@
 // table.js
 // contains table templates to reuse
 
-window.tableLabelsReady = fetch('../../data/table_labels.json')
+window.tableLabelsReady = fetch('../../data/utils/table_labels.json')
     .then(response => response.json())
     .then(data => {
         window.tableLabels = data;

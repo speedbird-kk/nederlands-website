@@ -129,7 +129,7 @@
       document.addEventListener('DOMContentLoaded', () => {
         window.currentLang = localStorage.getItem('lang') || 'en';
 
-        const quizDataPromise = fetch('../../data/numbers_quiz.json')
+        const quizDataPromise = fetch('../../data/quiz/numbers_quiz.json')
         .then(response => response.json())
       
       Promise.all([window.quizLabelsReady, quizDataPromise])

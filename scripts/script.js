@@ -6,8 +6,8 @@ const page = window.location.pathname.split('/').pop().replace('.html', '') || '
 const isTopic = window.location.pathname.includes('/topics/');
 
 const navbarPath = isTopic ? '../../navbar.html' : 'navbar.html';
-const navbarjsonPath = isTopic ? '../../data/navbar.json' : 'data/navbar.json';
-const pagejsonPath = isTopic ? `../../data/${page}.json` : `data/${page}.json`;
+const navbarjsonPath = isTopic ? '../../data/utils/navbar.json' : 'data/utils/navbar.json';
+const pagejsonPath = isTopic ? `../../data/content/${page}.json` : `data/content/${page}.json`;
 
 // Get translations from json file
 function setLanguage(lang) {
@@ -124,7 +124,7 @@ fetch(navbarPath)
             setLanguage(currentLang);
         });
 
-        const pagemapPath = isTopic ? '../../data/pagemap.json' : 'data/pagemap.json';
+        const pagemapPath = isTopic ? '../../data/utils/pagemap.json' : 'data/utils/pagemap.json';
 
         // Ensure current page highlighted
         fetch(pagemapPath)
@@ -150,10 +150,10 @@ let topicListPath = null;
 // Get href to next topic buttons
 if (window.location.pathname.includes('/topics/vocabulary')) {
     topicType = 'vocabulary';
-    topicListPath = '../../data/vocab_topics.json';
+    topicListPath = '../../data/utils/vocab_topics.json';
 } else if (window.location.pathname.includes('/topics/grammar')) {
     topicType = 'grammar';
-    topicListPath = '../../data/grammar_topics.json';
+    topicListPath = '../../data/utils/grammar_topics.json';
 }
 
 if (topicType && isTopic) {

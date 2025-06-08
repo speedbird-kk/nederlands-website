@@ -27,8 +27,6 @@
 
     <div class="translation-table-container" id="intro-questioning"></div>
 
-    <p>updated 2!</p>
-
     <p id="desc_3"></p>
     <p class="focus">Aangenaam!</p>
     <p id="desc_4"></p>
@@ -60,7 +58,7 @@
         const currentLang = localStorage.getItem('lang') || 'en';
         window.currentLang = currentLang;
 
-        const quizDataPromise = fetch('../../data/introductions_quiz.json')
+        const quizDataPromise = fetch('../../data/quiz/introductions_quiz.json')
           .then(response => response.json())
         
         const tableLabelsPromise = window.tableLabelsReady;

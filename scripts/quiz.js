@@ -11,7 +11,7 @@ function normaliseAnswer(str) {
 }
 
 // Get quiz labels
-window.quizLabelsReady = fetch('../../data/quiz_labels.json')
+window.quizLabelsReady = fetch('../../data/utils/quiz_labels.json')
     .then(response => response.json())
     .then(data => {
         window.quizLabels = data;

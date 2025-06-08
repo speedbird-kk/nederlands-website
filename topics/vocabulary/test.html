@@ -24,7 +24,7 @@
       document.addEventListener('DOMContentLoaded', () => {
         window.currentLang = localStorage.getItem('lang') || 'en';
 
-        const tableDataPromise = fetch('../../data/test.json')
+        const tableDataPromise = fetch('../../data/content/test.json')
         .then(response => response.json())
       
       Promise.all([window.tableLabelsReady, tableDataPromise])
