@@ -31,12 +31,27 @@ window.renderTranslationTable = function(containerId, tableData, currentLang) {
     const terms = tableData.en[`${containerId}-dutch`] || [];
     const translations = tableData?.[currentLang]?.[`${containerId}-lang`] || [];
 
+    function renderCellContent(cell, parts) {
+        if (!Array.isArray(parts)) {
+            cell.textContent = parts || '';
+            return;
+        }
+        parts.forEach(part => {
+            const span = document.createElement('span');
+            span.textContent = part.text || '';
+            if (part.class) span.classList.add(part.class);
+            if (part.id) span.id = part.id;
+            cell.appendChild(span);
+        });
+    }
+
     terms.forEach((term, i) => {
         const row = document.createElement('tr');
         const rowDutch = document.createElement('td');
         const rowLang = document.createElement('td');
-        rowDutch.textContent = term || '';
-        rowLang.textContent = translations[i] || '';
+        
+        renderCellContent(rowDutch, term);
+        renderCellContent(rowLang, translations[i]);
 
         row.append(rowDutch, rowLang);
         body.append(row);
