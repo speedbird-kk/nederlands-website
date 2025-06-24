@@ -23,7 +23,9 @@ window.renderInputQuiz = function(containerId, quizData, currentLang) {
     if (!container) return;
     container.innerHTML = '';
 
-    quizData.forEach((question) => {
+    const inputElements = [];
+
+    quizData.forEach((question, index) => {
         const div = document.createElement('div');
         div.classList.add('quiz-item');
 
@@ -65,6 +67,11 @@ window.renderInputQuiz = function(containerId, quizData, currentLang) {
                 input.disabled = true;
                 checkButton.disabled = true;
                 checkButton.style.opacity = 0.7;
+
+                const nextInput = inputElements[index + 1];
+                if (nextInput && !nextInput.disabled) {
+                    nextInput.focus();
+                }
             } else {
                 feedback.textContent = window.quizLabels?.[currentLang]?.wrong || 'Try again!';
                 feedback.classList.add('incorrect');
@@ -80,6 +87,8 @@ window.renderInputQuiz = function(containerId, quizData, currentLang) {
 
         div.append(input, checkButton, feedback);
         container.appendChild(div);
+
+        inputElements.push(input);
     });
 };
 
@@ -186,6 +195,8 @@ window.renderConversationQuiz = function (containerId, quizData, currentLang) {
 
             inputRow.append(input, checkButton);
             container.append(inputRow, feedback);
+
+            if (step > 0) input.focus();
         } else {
             setTimeout(() => {
                 step++;
@@ -223,6 +234,9 @@ window.renderFillQuiz = function(containerId, quizData, currentLang) {
             input.addEventListener('keydown', (event) => {
                 if (event.key === 'Enter') {
                     checkButton.click();
+                } else if (event.key === 'ArrowRight' || event.key === 'ArrowDown') {
+                    const nextInput = inputs[inputs.indexOf(input) + 1];
+                    if (nextInput) nextInput.focus();
                 }
             });
 
