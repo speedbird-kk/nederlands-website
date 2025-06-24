@@ -1,23 +1,35 @@
 {
     "en": {
-        "test-table-dutch": [
+        "sample-table-dutch": [
             "Hallo",
             "Hoe gaat het",
             "Dankjewel"
         ],
         
-        "test-table-lang": [
+        "sample-table-lang": [
             "Hello",
             "How are you",
             "Thank you"
+        ],
+
+        "test-table-dutch": [
+            "Goedemorgen"
+        ],
+
+        "test-table-lang": [
+            "Good morning"
         ]
     },
 
     "fr": {
-        "test-table-lang": [
+        "sample-table-lang": [
             "Bonjour",
             "Comment vas-tu",
             "Merci"
+        ],
+
+        "test-table-lang": [
+            "Bonjour"
         ]
     }
 }

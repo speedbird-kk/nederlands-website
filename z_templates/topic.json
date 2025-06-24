@@ -1,0 +1,38 @@
+{
+    "en": {
+        "head_title": "",
+
+        "title": "",
+        "intro": "",
+
+        "sample-table-dutch": [
+            "term"
+        ],
+        "sample-table-lang": [
+            "translation"
+        ],
+
+        "word-for-word-table-dutch": [
+            {"ik": "noun"},
+            {"studeer": "verb"},
+            {"nederlands": "noun"}
+        ],
+        "word-for-word-table-lang": [
+            "I", "learn", "Dutch"
+        ]
+    },
+
+    "fr": {
+        "head_title": "",
+        
+        "title": "",
+        "intro": "",
+
+        "sample-table-lang": [
+            "traduction"
+        ],
+        "word-for-word-table-lang": [
+            "J'", "étudie", "le néerlandais"
+        ]
+    }
+}

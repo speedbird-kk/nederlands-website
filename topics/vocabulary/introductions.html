@@ -20,117 +20,30 @@
       <p id="intro"></p>
     </main>
 
-    <table class="translation-table">
-        <thead>
-            <tr>
-                <th id="dutch"></th>
-                <th id="lang"></th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>Ik ben...</td>
-                <td id="am"></td>
-            </tr>
-            <tr>
-                <td>Ik heet...</td>
-                <td id="name"></td>
-            </tr>
-            <tr>
-                <td>Mijn naam is...</td>
-                <td id="name_2"></td>
-            </tr>
-            <tr>
-                <td>Ik ben... jaar oud</td>
-                <td id="age"></td>
-            </tr>
-            <tr>
-                <td>Ik kom uit...</td>
-                <td id="from"></td>
-            </tr>
-            <tr>
-                <td>Ik woon in...</td>
-                <td id="live"></td>
-            </tr>
-            <tr>
-                <td>Ik ben op... jarig</td>
-                <td id="birthday"></td>
-            </tr>
-        </tbody>
-    </table>
+    <div class="translation-table-container" id="intro-answering"></div>
 
     <p id="desc_1"></p>
     <p id="desc_2"></p>
 
-    <table class="translation-table">
-        <thead>
-            <th id="dutch_2"></th>
-            <th id="lang_2"></th>
-        </thead>
-        <tbody>
-            <tr>
-                <td>Wie ben je?</td>
-                <td id="qam"></td>
-            </tr>
-            <tr>
-                <td>Hoe heet je?</td>
-                <td id="qname"></td>
-            </tr>
-            <tr>
-                <td>Wat is jouw naam?</td>
-                <td id="qname_2"></td>
-            </tr>
-            <tr>
-                <td>Hoe oud ben je?</td>
-                <td id="qage"></td>
-            </tr>
-            <tr>
-                <td>Waar kom je vandaan?</td>
-                <td id="qfrom"></td>
-            </tr>
-            <tr>
-                <td>Waar woon je?</td>
-                <td id="qlive"></td>
-            </tr>
-            <tr>
-                <td>Wanneer ben je jarig?</td>
-                <td id="qbirthday"></td>
-            </tr>
-        </tbody>
-    </table>
+    <div class="translation-table-container" id="intro-questioning"></div>
 
     <p id="desc_3"></p>
     <p class="focus">Aangenaam!</p>
     <p id="desc_4"></p>
     <p class="focus">Leuk je te ontmoeten!</p>
     <p id="desc_5"></p>
-    
-    <div class="table-wrapper">
-        <table class="word-for-word">
-            <tr>
-                <td><span class="adjective">Leuk</span></td>
-                <td><span class="noun">je</span></td>
-                <td><span class="other">te</span></td>
-                <td><span class="verb">ontmoeten!</span></td>
-            </tr>
-            <tr>
-                <td><span class="adjective" id="nice"></span></td>
-                <td><span class="noun" id="you"></span></td>
-                <td><span class="other" id="to"></span></td>
-                <td><span class="verb" id="meet"></span></td>
-            </tr>
-        </table>
-    </div>
+
+    <div class="word-for-word-table-container" id="leuk-je"></div>
 
     <section class="quiz-section">
       <h2>Quiz</h2>
       <p id="instruction_1"></p>
-      <div id="fill-quiz"></div>
+      <div class="fill-quiz" id="introduction"></div>
     </section>
 
     <section class="quiz-section">
         <p id="instruction_2"></p>
-        <div id="conversation-quiz"></div>
+        <div class="conversation-quiz" id="questions"></div>
     </section>
 
     <div id="next_topic_wrapper" class="next-topic">
@@ -138,19 +51,28 @@
     </div>
 
     <script src="../../scripts/quiz.js" defer></script>
+    <script src="../../scripts/table.js" defer></script>
     <script src="../../scripts/script.js" defer></script>
     <script>
       document.addEventListener('DOMContentLoaded', () => {
-        window.currentLang = localStorage.getItem('lang') || 'en';
+        const currentLang = localStorage.getItem('lang') || 'en';
+        window.currentLang = currentLang;
 
-        const quizDataPromise = fetch('../../data/introductions_quiz.json')
-        .then(response => response.json())
+        const quizDataPromise = fetch('../../data/quiz/introductions_quiz.json')
+          .then(response => response.json())
+        
+        const tableLabelsPromise = window.tableLabelsReady;
+        const quizLabelsPromise = window.quizLabelsReady;
       
-      Promise.all([window.quizLabelsReady, quizDataPromise])
-        .then(([_, quizData]) => {
+      Promise.all([
+        quizDataPromise,
+        quizLabelsPromise,
+        tableLabelsPromise
+      ])
+        .then(([quizData]) => {
           window.quizDataCache = quizData;
-          window.renderFillQuiz('fill-quiz', quizData.fillQuiz, window.currentLang);
-          window.renderConversationQuiz('conversation-quiz', quizData.conversationQuiz, window.currentLang);
+
+          setLanguage(currentLang);
         });
       });
     </script>

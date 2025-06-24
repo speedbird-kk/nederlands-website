@@ -72,40 +72,7 @@
 
     <p id="desc_3"></p>
 
-    <table class="translation-table">
-      <thead>
-        <tr>
-          <th id="dutch"></th>
-          <th id="lang"></th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>
-            <span class="noun">Vier</span><span>-en-</span><span class="verb">twintig</span>
-          </td>
-          <td>
-            <span class="verb" id="twenty"></span><span>-</span><span class="noun" id="four"></span>
-          </td>
-        </tr>
-        <tr>
-          <td>
-            <span class="noun">Twee</span><span>-en-</span><span class="verb">vijftig</span>
-          </td>
-          <td>
-            <span class="verb" id="fifty"></span><span>-</span><span class="noun" id="two"></span>
-          </td>
-        </tr>
-        <tr>
-          <td>
-            <span class="noun">Zeven</span><span>-en-</span><span class="verb">tachtig</span>
-          </td>
-          <td>
-            <span class="verb" id="eighty"></span><span>-</span><span class="noun" id="seven"></span>
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="translation-table-container" id="number-table"></div>
 
     <p id="desc_4"></p>
 
@@ -116,7 +83,7 @@
     <section class="quiz-section">
       <h2>Quiz</h2>
       <p id="instruction_1"></p>
-      <div id="input-quiz"></div>
+      <div class="input-quiz" id="numbers-quiz"></div>
     </section>
 
     <div id="next_topic_wrapper" class="next-topic">
@@ -124,18 +91,28 @@
     </div>
 
     <script src="../../scripts/quiz.js" defer></script>
+    <script src="../../scripts/table.js" defer></script>
     <script src="../../scripts/script.js" defer></script>
     <script>
       document.addEventListener('DOMContentLoaded', () => {
-        window.currentLang = localStorage.getItem('lang') || 'en';
+        const currentLang = localStorage.getItem('lang') || 'en';
+        window.currentLang = currentLang;
 
-        const quizDataPromise = fetch('../../data/numbers_quiz.json')
-        .then(response => response.json())
+        const quizDataPromise = fetch('../../data/quiz/numbers_quiz.json')
+          .then(response => response.json())
+        
+        const tableLabelsPromise = window.tableLabelsReady;
+        const quizLabelsPromise = window.quizLabelsReady;
       
-      Promise.all([window.quizLabelsReady, quizDataPromise])
-        .then(([_, quizData]) => {
+      Promise.all([
+        quizDataPromise,
+        quizLabelsPromise,
+        tableLabelsPromise
+      ])
+        .then(([quizData]) => {
           window.quizDataCache = quizData;
-          window.renderInputQuiz('input-quiz', quizData.inputQuiz, window.currentLang);
+
+          setLanguage(currentLang);
         });
       });
     </script>

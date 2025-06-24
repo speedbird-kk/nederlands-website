@@ -1,5 +1,5 @@
 {
-    "fillQuiz": [
+    "introduction": [
         { "text": "Hoi! " },
         { "answers": ["Ik ben", "Ik heet"] },
         { "text": " Julia en ik ben zesentwintig " },
@@ -12,7 +12,7 @@
         { "answers": ["jarig"] },
         { "text": ". Aangenaam!" }
     ],
-    "conversationQuiz": [
+    "questions": [
         {
             "prompt": "Aangenaam!",
             "instruction": ["Ask \"what is your name?\":", "Demandez « comment tu t'appelles ? » :"],

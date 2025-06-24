@@ -20,133 +20,21 @@
       <p id="intro"></p>
     </main>
 
-    <table class="translation-table">
-      <thead>
-        <tr>
-          <th id="dutch"></th>
-          <th id="lang"></th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Hallo</td>
-          <td id="hello"></td>
-        </tr>
-        <tr>
-          <td>Goedemorgen</td>
-          <td id="morning"></td>
-        </tr>
-        <tr>
-          <td>Goedemiddag</td>
-          <td id="afternoon"></td>
-        </tr>
-        <tr>
-          <td>Goedenavond</td>
-          <td id="evening"></td>
-        </tr>
-        <tr>
-          <td>Hoi</td>
-          <td id="hi"></td>
-        </tr>
-        <tr>
-          <td>Doei</td>
-          <td id="bye"></td>
-        </tr>
-        <tr>
-          <td>Tot ziens</td>
-          <td id="see_you"></td>
-        </tr>
-        <tr>
-          <td>Dank je</td>
-          <td id="thanks"></td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="translation-table-container" id="greetings-table"></div>
 
     <p id="desc_1"></p>
     <p class="focus">Hoe gaat het met je?</p>
     <p id="desc_2"></p>
 
-    <div class="table-wrapper">
-      <table class="word-for-word">
-        <tr>
-          <td><span class="other">Hoe </span></td>
-          <td><span class="verb">gaat </span></td>
-          <td><span class="noun">het </span></td>
-          <td><span class="preposition">met </span></td>
-          <td><span class="noun">je?</span></td>
-        </tr>
-        <tr>
-          <td><span class="other" id="how"></span></td>
-          <td><span class="verb" id="goes"></span></td>
-          <td><span class="noun" id="it"></span></td>
-          <td><span class="preposition" id="with"></span></td>
-          <td><span class="noun" id="you"></span></td>
-        </tr>
-      </table>
-    </div>
+    <div class="word-for-word-table-container" id="hoe-gaat"></div>
 
     <p id="desc_3"></p>
 
-    <table class="translation-table">
-      <thead>
-        <tr>
-          <th id="dutch_2"></th>
-          <th id="lang_2"></th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Goed</td>
-          <td id="good"></td>
-        </tr>
-        <tr>
-          <td>Prima</td>
-          <td id="fine"></td>
-        </tr>
-        <tr>
-          <td>Niet zo goed</td>
-          <td id="not"></td>
-        </tr>
-        <tr>
-          <td>Slecht</td>
-          <td id="bad"></td>
-        </tr>
-        <tr>
-          <td>En met jou?</td>
-          <td id="and"></td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="translation-table-container" id="responses-table"></div>
 
     <p id="desc_4"></p>
-
-    <table class="translation-table">
-      <thead>
-        <tr>
-          <th id="dutch_3"></td>
-          <th id="lang_3"></td>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Wat leuk!</td>
-          <td id="nice"></td>
-        </tr>
-        <tr>
-          <td>Fijn om te horen!</td>
-          <td id="hear"></td>
-        </tr>
-        <tr>
-          <td>Wat jammer.</td>
-          <td id="shame"></td>
-        </tr>
-        <tr>
-          <td>Wat vervelend.</td>
-          <td id="unfortunate"></td>
-        </tr>
-      </tbody>
-    </table>
+    
+    <div class="translation-table-container" id="reactions-table"></div>
 
     <div>
       <h3 id="bonus"></h3>
@@ -156,30 +44,7 @@
       <p class="focus">Ik hoop dat het beter met je gaat.</p>
       <p id="desc_9"></p>
 
-      <div class="table-wrapper">
-        <table class="word-for-word">
-          <tr>
-            <td><span class="noun">Ik</span></td>
-            <td><span class="verb">hoop</span></td>
-            <td><span class="other">dat</span></td>
-            <td><span class="noun">het</span></td>
-            <td><span class="adjective">beter</span></td>
-            <td><span class="preposition">met</span></td>
-            <td><span class="noun">je</span></td>
-            <td><span class="verb">gaat.</span></td>
-          </tr>
-          <tr>
-            <td><span class="noun" id="i"></span></td>
-            <td><span class="verb" id="hope"></span></td>
-            <td><span class="other" id="that"></span></td>
-            <td><span class="noun" id="it_2"></span></td>
-            <td><span class="adjective" id="better"></span></td>
-            <td><span class="preposition" id="with_2"></span></td>
-            <td><span class="noun" id="you_2"></span></td>
-            <td><span class="verb" id="goes_2"></span></td>
-          </tr>
-        </table>
-      </div>
+      <div class="word-for-word-table-container" id="ik-hoop"></div>
 
       <span id="desc_10"></span><a href="../../grammar.html" id="grammar"></a><span id="desc_11"></span>
     </div>
@@ -187,12 +52,12 @@
     <section class="quiz-section">
       <h2>Quiz</h2>
       <p id="instruction_1"></p>
-      <div id="input-quiz"></div>
+      <div class='input-quiz' id="time-of-day"></div>
     </section>
 
     <section class="quiz-section">
       <p id="instruction_2"></p>
-      <div id="conversation-quiz"></div>
+      <div class="conversation-quiz" id="greetings-conversation"></div>
     </section>
 
     <div id="next_topic_wrapper" class="next-topic">
@@ -200,19 +65,28 @@
     </div>
 
     <script src="../../scripts/quiz.js" defer></script>
+    <script src="../../scripts/table.js" defer></script>
     <script src="../../scripts/script.js" defer></script>
     <script>
       document.addEventListener('DOMContentLoaded', () => {
-        window.currentLang = localStorage.getItem('lang') || 'en';
+        const currentLang = localStorage.getItem('lang') || 'en';
+        window.currentLang = currentLang;
 
-        const quizDataPromise = fetch('../../data/greetings_quiz.json')
-        .then(response => response.json())
+        const quizDataPromise = fetch('../../data/quiz/greetings_quiz.json')
+          .then(response => response.json())
+        
+        const tableLabelsPromise = window.tableLabelsReady;
+        const quizLabelsPromise = window.quizLabelsReady;
       
-      Promise.all([window.quizLabelsReady, quizDataPromise])
-        .then(([_, quizData]) => {
+      Promise.all([
+        quizDataPromise,
+        quizLabelsPromise,
+        tableLabelsPromise
+      ])
+        .then(([quizData]) => {
           window.quizDataCache = quizData;
-          window.renderInputQuiz('input-quiz', quizData.inputQuiz, window.currentLang);
-          window.renderConversationQuiz('conversation-quiz', quizData.conversationQuiz, window.currentLang);
+
+          setLanguage(currentLang);
         });
       });
     </script>
