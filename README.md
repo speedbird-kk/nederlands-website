@@ -9,6 +9,11 @@ relatedTemplates:
 
 # Welkom bij de eerste website waarop je alles over Nederlands kunt leren in zowel Engels als Frans !
 
+1. In modularising-fixing branch, fix the error.
+2. Merge with main
+3. Make a new branch for mobile-display
+4. Edit to make it well displayable on mobile and merge with main
+
 Plans:
 Have a vocabulary page and a grammar page
 Each of those pages has a list of topics with links

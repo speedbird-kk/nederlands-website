@@ -56,15 +56,20 @@ function setLanguage(lang) {
             }
         ];
 
+        const hasTables = document.querySelector(
+            '.translation-table-container',
+            '.word-for-word-table-container'
+        );
+
         // Ensure tableLabels loaded and render all table types
-        if(window.tableLabels) {
+        if(hasTables && window.tableLabels) {
             tableTypes.forEach(({ class: className, render }) => {
                 document.querySelectorAll(className).forEach(container => {
                     const tableId = container.id;
                     render(tableId, window.pageDataCache, window.currentLang);
                 });
             });
-        } else {
+        } else if (hasTables && window.tableLabelsReady?.then) {
             window.tableLabelsReady.then(() => {
                 tableTypes.forEach(({ class: className, render }) => {
                     document.querySelectorAll(className).forEach(container => {
@@ -94,6 +99,8 @@ function setLanguage(lang) {
     quizTypes.forEach(({ class: className, render }) => {
         document.querySelectorAll(className).forEach(container => {
             const quizId = container.id;
+            const quizData = window.quizDataCache?.[quizId];
+            if (!quizData) return;
             render(quizId, window.quizDataCache[quizId], window.currentLang);
         });
     });
