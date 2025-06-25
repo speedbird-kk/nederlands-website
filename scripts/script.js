@@ -122,6 +122,15 @@ fetch(navbarPath)
             link.setAttribute('href', resolvedPath);
         });
 
+        // Hamburger menu listener for mobile
+        document.addEventListener('click', (e) => {
+            if (e.target && e.target.id === 'menu_toggle') {
+                document.querySelectorAll('.menu-item').forEach(item => {
+                    item.classList.toggle('show');
+                });
+            }
+        });
+
         // Language toggle listener once the navigation bar is loaded
         const toggle = document.getElementById('lang_toggle');
         toggle.addEventListener('click', (e) => {
