@@ -22,6 +22,15 @@ body {
     overflow: hidden;
 }
 
+.nav-links {
+    display: flex;
+    flex-direction: row;
+}
+
+.hamburger {
+    display: none;
+}
+
 .nav-bar a {
     display: block;
     padding: 0.9rem 1.6rem;
@@ -157,4 +166,55 @@ body {
     display: block;
     margin: 1rem auto;
     max-width: 500px;
+}
+
+@media (max-width: 768px) {
+    .nav-bar {
+        flex-wrap: wrap;
+    }
+
+    .menu-item {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.5s ease-out;
+        flex-direction: column;
+        background-color: var(--main-nav-colour);
+        width: 100%;
+        z-index: 999;
+        order: 2;
+    }
+
+    .menu-item.show {
+        max-height: 300px;
+    }
+
+    .menu-item a {
+        display: block;
+        padding: 0.9rem 1.6rem;
+        color: white;
+        text-decoration: none;
+        border-top: 1px solid white;
+    }
+
+    .hamburger {
+        display: block;
+        order: 0;
+    }
+
+    .hamburger button {
+        background: none;
+        border: none;
+        font-size: 1.5rem;
+        color: white;
+        padding: 0.7rem 1.6rem;
+        cursor: pointer;
+    }
+
+    #lang_toggle {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        order: 1;
+        flex-shrink: 0;
+    }
 }
