@@ -9,6 +9,10 @@ relatedTemplates:
 
 # Welkom bij de eerste website waarop je alles over Nederlands kunt leren in zowel Engels als Frans !
 
+0. Add a overlay until all content is ready to prevent flashes of unloaded content
+1. For mobile, add a margin on left and right just a little bit
+2. also ensure the check button in quizzes always appears at the right of the page
+
 1. In modularising-fixing branch, fix the error.
 2. Merge with main
 3. Make a new branch for mobile-display
