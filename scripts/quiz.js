@@ -47,6 +47,9 @@ window.renderInputQuiz = function(containerId, quizData, currentLang) {
         input.type = 'text';
         input.dataset.answer = question.answer;
 
+        const feedbackButtonWrapper = document.createElement('div');
+        feedbackButtonWrapper.classList.add('feedback-button-wrapper');
+
         const checkButton = document.createElement('button');
         checkButton.textContent = window.quizLabels?.[currentLang]?.check || 'Check';
 
@@ -85,7 +88,8 @@ window.renderInputQuiz = function(containerId, quizData, currentLang) {
             }
         });
 
-        div.append(input, checkButton, feedback);
+        feedbackButtonWrapper.append(checkButton, feedback)
+        div.append(input, feedbackButtonWrapper);
         container.appendChild(div);
 
         inputElements.push(input);
