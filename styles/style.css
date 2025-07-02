@@ -15,6 +15,15 @@ body {
     justify-content: center;
     align-items: center;
     z-index: 999;
+
+    opacity: 1;
+    transition: opacity 0.4s ease;
+    will-change: opacity;
+    pointer-events: none;
+}
+
+#loading-overlay.fade-out {
+    opacity: 0;
 }
 
 .nav-bar {
