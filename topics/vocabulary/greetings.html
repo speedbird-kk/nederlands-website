@@ -9,6 +9,7 @@
   </head>
 
   <body>
+    <div id="loading-overlay">Loading...</div>
 
     <nav id="navbar"></nav>
 
@@ -88,6 +89,9 @@
           window.quizDataCache = quizData;
 
           setLanguage(currentLang);
+
+          const overlay = document.getElementById('loading-overlay');
+          if (overlay) overlay.style.display = 'none';
         });
       });
     </script>
