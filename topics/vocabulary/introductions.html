@@ -76,8 +76,8 @@
       ])
         .then(([quizData]) => {
           window.quizDataCache = quizData;
-
           setLanguage(currentLang);
+          window.hideOverlay();
         });
       });
     </script>

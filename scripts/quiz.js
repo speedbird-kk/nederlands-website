@@ -97,7 +97,7 @@ window.renderInputQuiz = function(containerId, quizData, currentLang) {
 };
 
 // Conversation quiz
-window.renderConversationQuiz = function (containerId, quizData, currentLang) {
+window.renderConversationQuiz = function(containerId, quizData, currentLang) {
     const container = document.getElementById(containerId);
     if (!container) return;
     container.innerHTML = '';

@@ -189,7 +189,7 @@ if (topicType && isTopic) {
         });
 }
 
-document.addEventListener('DOMContentLoaded', () => {
+window.hideOverlay = function() {
     const overlay = document.getElementById('loading-overlay');
     if (overlay) {
         setTimeout(() => {
@@ -199,4 +199,4 @@ document.addEventListener('DOMContentLoaded', () => {
             }, 400);
         }, 100);
     }
-})
+}
