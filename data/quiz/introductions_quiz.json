@@ -9,7 +9,7 @@
         { "text": " Nederland. " },
         { "answers": ["Ik woon in"] },
         { "text": " Amsterdam. Ik ben op 15 augustus " },
-        { "answers": ["jarig"] },
+        { "answers": ["jarig", "geboren"] },
         { "text": ". Aangenaam!" }
     ],
     "questions": [
