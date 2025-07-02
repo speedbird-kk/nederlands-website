@@ -9,6 +9,10 @@
   </head>
 
   <body>
+    <div id="loading-overlay">
+      <div class="loading-navbar"></div>
+      <div class="loading-content"></div>
+    </div>
 
     <nav id="navbar"></nav>
 
@@ -35,7 +39,7 @@
         const currentLang = localStorage.getItem('lang') || 'en';
         window.currentLang = currentLang;
 
-        const quizDataPromise = fetch('../../data/greetings_quiz.json')
+        const quizDataPromise = fetch('../../data/quiz/greetings_quiz.json')
           .then(response => response.json())
         
         const tableLabelsPromise = window.tableLabelsReady;

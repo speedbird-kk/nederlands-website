@@ -188,3 +188,15 @@ if (topicType && isTopic) {
             }
         });
 }
+
+document.addEventListener('DOMContentLoaded', () => {
+    const overlay = document.getElementById('loading-overlay');
+    if (overlay) {
+        setTimeout(() => {
+            overlay.classList.add('fade-out');
+            setTimeout(() => {
+                overlay.style.display = 'none';
+            }, 400);
+        }, 100);
+    }
+})

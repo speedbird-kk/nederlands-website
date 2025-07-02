@@ -10,6 +10,10 @@
   </head>
 
   <body>
+    <div id="loading-overlay">
+      <div class="loading-navbar"></div>
+      <div class="loading-content"></div>
+    </div>
 
     <nav id="navbar"></nav>
 
@@ -31,5 +35,29 @@
     <script src="../../scripts/quiz.js" defer></script>
     <script src="../../scripts/table.js" defer></script>
     <script src="../../scripts/script.js" defer></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const currentLang = localStorage.getItem('lang') || 'en';
+        window.currentLang = currentLang;
+
+        // CHANGE LOADING JSON FILE
+        const quizDataPromise = fetch('../../data/quiz/greetings_quiz.json')
+          .then(response => response.json())
+        
+        const tableLabelsPromise = window.tableLabelsReady;
+        const quizLabelsPromise = window.quizLabelsReady;
+      
+      Promise.all([
+        quizDataPromise,
+        quizLabelsPromise,
+        tableLabelsPromise
+      ])
+        .then(([quizData]) => {
+          window.quizDataCache = quizData;
+
+          setLanguage(currentLang);
+        });
+      });
+    </script>
   </body>
 </html>
