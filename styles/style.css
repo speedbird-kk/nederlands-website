@@ -13,7 +13,6 @@ body {
     background: var(--main-bg-colour);
     display: flex;
     justify-content: center;
-    align-items: center;
     z-index: 9999;
 
     opacity: 1;
@@ -24,6 +23,18 @@ body {
 
 #loading-overlay.fade-out {
     opacity: 0;
+}
+
+.loading-navbar {
+    width: 100%;
+    height: 54px;
+    background-color: var(--main-nav-colour);
+    border-bottom: 2px solid white;
+    flex-shrink: 0;
+}
+
+.loading-content {
+    flex-grow: 1;
 }
 
 .nav-bar {
