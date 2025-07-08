@@ -9,6 +9,10 @@ relatedTemplates:
 
 # Welkom bij de eerste website waarop je alles over Nederlands kunt leren in zowel Engels als Frans !
 
+0. Fix overlay on index, vocabulary and grammar so that it is only after translations loaded (do this after modifying dynamical list generation of topics, see 1)
+1. Use data/utils/vocab_topics.json and grammar_topics.json to dynamically generate the list of topics on vocabulary.html and grammar.html and make it look nicer
+
+
 0. Add a overlay until all content is ready to prevent flashes of unloaded content
 1. For mobile, add a margin on left and right just a little bit
 2. also ensure the check button in quizzes always appears at the right of the page

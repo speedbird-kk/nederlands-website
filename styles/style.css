@@ -67,7 +67,7 @@ body {
     text-decoration: none;
     background-color: var(--main-nav-colour);
     color: white;
-    transition: background-color 0.2;
+    transition: background-color 0.2s;
 }
 
 .nav-bar a.active {
