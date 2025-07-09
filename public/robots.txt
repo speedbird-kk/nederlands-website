@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nederlands-website.vercel.app/sitemap.xml

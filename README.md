@@ -9,8 +9,10 @@ relatedTemplates:
 
 # Welkom bij de eerste website waarop je alles over Nederlands kunt leren in zowel Engels als Frans !
 
+0.0 Do SEO things, google search console.
 0. Fix overlay on index, vocabulary and grammar so that it is only after translations loaded (do this after modifying dynamical list generation of topics, see 1)
 1. Use data/utils/vocab_topics.json and grammar_topics.json to dynamically generate the list of topics on vocabulary.html and grammar.html and make it look nicer
+2. Add a how to use site section to the home page.
 
 FUTURE: Make a "Study" tab and there, list pages corresponding to each page in vocabulary and make a flashcard page with all the new words in each vocabulary page. below the flashcards, add a quizlet style quiz where user enters the Dutch translation of each word / phrase and it repeats until they get everything correct 
 Also, once vocabulary topics become a lot, sort them into units and make them expand with accordions for each unit.

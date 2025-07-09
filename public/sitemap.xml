@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+        <loc>https://nederlands-website.vercel.app/</loc>
+    </url>
+    <url>
+        <loc>https://nederlands-website.vercel.app/vocabulary</loc>
+    </url>
+    <url>
+        <loc>https://nederlands-website.vercel.app/grammar</loc>
+    </url>
+    <url>
+        <loc>https://nederlands-website.vercel.app/topics/vocabulary/greetings.html</loc>
+    </url>
+    <url>
+        <loc>https://nederlands-website.vercel.app/topics/vocabulary/numbers.html</loc>
+    </url>
+    <url>
+        <loc>https://nederlands-website.vercel.app/topics/vocabulary/introductions.html</loc>
+    </url>
+    <url>
+        <loc>https://nederlands-website.vercel.app/topics/grammar/conjugations.html</loc>
+    </url>
+</urlset>
