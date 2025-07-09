@@ -5,13 +5,17 @@
     { "source": "/vocabulary", "destination": "/vocabulary.html" },
     { "source": "/grammar", "destination": "/grammar.html" },
     { "source": "/topics/vocabulary/greetings", "destination": "/topics/vocabulary/greetings.html"},
-    { "source": "/topics/vocabulary/numbers", "destination": "/topics/vocabulary/numbers.html"}
+    { "source": "/topics/vocabulary/numbers", "destination": "/topics/vocabulary/numbers.html"},
+    { "source": "/topics/vocabulary/introductions", "destination": "/topics/vocabulary/introductions.html"},
+    { "source": "/topics/grammar/conjugations", "destination": "/topics/grammar/conjugations.html"}
   ],
   "redirects": [
     { "source": "/index.html", "destination": "/", "permanent": true },
     { "source": "/vocabulary.html", "destination": "/vocabulary", "permanent": true },
     { "source": "/grammar.html", "destination": "/grammar", "permanent": true },
     { "source": "/topics/vocabulary/greetings.html", "destination": "/topics/vocabulary/greetings", "permanent": true },
-    { "source": "/topics/vocabulary/numbers.html", "destination": "/topics/vocabulary/numbers", "permanent": true }
+    { "source": "/topics/vocabulary/numbers.html", "destination": "/topics/vocabulary/numbers", "permanent": true },
+    { "source": "/topics/vocabulary/introductions.html", "destination": "/topics/vocabulary/introductions", "permanent": true },
+    { "source": "/topics/grammar/conjugations.html", "destination": "/topics/grammar/conjugations.html", "permanent": true }
   ]
 }
