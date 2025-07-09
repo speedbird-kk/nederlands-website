@@ -12,6 +12,9 @@ relatedTemplates:
 0. Fix overlay on index, vocabulary and grammar so that it is only after translations loaded (do this after modifying dynamical list generation of topics, see 1)
 1. Use data/utils/vocab_topics.json and grammar_topics.json to dynamically generate the list of topics on vocabulary.html and grammar.html and make it look nicer
 
+FUTURE: Make a "Study" tab and there, list pages corresponding to each page in vocabulary and make a flashcard page with all the new words in each vocabulary page. below the flashcards, add a quizlet style quiz where user enters the Dutch translation of each word / phrase and it repeats until they get everything correct 
+Also, once vocabulary topics become a lot, sort them into units and make them expand with accordions for each unit.
+
 
 0. Add a overlay until all content is ready to prevent flashes of unloaded content
 1. For mobile, add a margin on left and right just a little bit
