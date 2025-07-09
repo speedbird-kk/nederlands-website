@@ -16,6 +16,6 @@
     { "source": "/topics/vocabulary/greetings.html", "destination": "/topics/vocabulary/greetings", "permanent": true },
     { "source": "/topics/vocabulary/numbers.html", "destination": "/topics/vocabulary/numbers", "permanent": true },
     { "source": "/topics/vocabulary/introductions.html", "destination": "/topics/vocabulary/introductions", "permanent": true },
-    { "source": "/topics/grammar/conjugations.html", "destination": "/topics/grammar/conjugations.html", "permanent": true }
+    { "source": "/topics/grammar/conjugations.html", "destination": "/topics/grammar/conjugations", "permanent": true }
   ]
 }
