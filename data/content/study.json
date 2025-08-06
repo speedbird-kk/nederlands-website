@@ -1,0 +1,19 @@
+{
+    "en": {
+        "head_title": "Study",
+
+        "title": "Study",
+        "intro": "Click on one of the topics below to start learning new words!",
+        
+        "contents_title": "Table of Contents"
+    },
+
+    "fr": {
+        "head_title": "Étudier",
+
+        "title": "Étudier",
+        "intro": "Cliquez sur un sujet ci-dessous pour commencer à apprendre de nouveaux mots !",
+
+        "contents_title": "Table des Matières"
+    }
+}
