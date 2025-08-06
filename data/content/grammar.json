@@ -4,9 +4,7 @@
 
         "title": "Grammar",
         "intro": "Click on one of the topics below to learn grammar concepts!",
-        "contents_title": "Table of Contents",
-
-        "content_1": "Regular verb conjugations"
+        "contents_title": "Table of Contents"
     },
 
     "fr": {
@@ -14,8 +12,6 @@
 
         "title": "Grammaire",
         "intro": "Cliquez sur un sujet ci-dessous pour commencer à apprendre des concepts grammaticaux!",
-        "contents_title": "Table des Matières",
-
-        "content_1": "Conjugaisons des verbes réguliers"
+        "contents_title": "Table des Matières"
     }
 }
