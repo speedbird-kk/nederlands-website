@@ -3,6 +3,7 @@
         "nav_home": "Home",
         "nav_vocab": "Vocabulary",
         "nav_grammar": "Grammar",
+        "nav_study": "Study",
         "lang_toggle": "Français",
         "lang_icon": "francais.png"
     },
@@ -11,6 +12,7 @@
         "nav_home": "Accueil",
         "nav_vocab": "Vocabulaire",
         "nav_grammar": "Grammaire",
+        "nav_study": "Étudier",
         "lang_toggle": "English",
         "lang_icon": "english.png"
     }

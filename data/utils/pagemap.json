@@ -2,6 +2,7 @@
     "index": "nav_home",
     "vocabulary": "nav_vocab",
     "grammar": "nav_grammar",
+    "study": "nav_study",
 
     "numbers": "nav_vocab",
     "greetings": "nav_vocab",

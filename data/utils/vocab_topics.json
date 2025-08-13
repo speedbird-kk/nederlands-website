@@ -1,1 +1,20 @@
-["greetings", "numbers", "introductions"]
+[
+    {
+        "ref": "greetings",
+        "en": "Greetings",
+        "fr": "Salutations",
+        "nl": " (Groeten)"
+    },
+    {
+        "ref": "numbers",
+        "en": "Numbers",
+        "fr": "Nombres",
+        "nl": " (Nummers)"
+    },
+    {
+        "ref": "introductions",
+        "en": "Introducing yourself",
+        "fr": "Vous présenter",
+        "nl": " (Over jezelf vertellen)"
+    }
+]

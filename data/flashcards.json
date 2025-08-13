@@ -1,0 +1,29 @@
+[
+  {
+    "NL":"hoi",
+    "EN":"hi",
+    "FR":"salut",
+    "TOPIC":"greetings",
+    "DIFFICULTY":1,
+    "DE\/HET":null,
+    "REG\/IRR":null
+  },
+  {
+    "NL":"hoe",
+    "EN":"how",
+    "FR":"comment",
+    "TOPIC":"greetings",
+    "DIFFICULTY":1,
+    "DE\/HET":null,
+    "REG\/IRR":null
+  },
+  {
+    "NL":"een",
+    "EN":"one",
+    "FR":"un",
+    "TOPIC":"numbers",
+    "DIFFICULTY":1,
+    "DE\/HET":null,
+    "REG\/IRR":null
+  }
+]

@@ -5,10 +5,7 @@
         "title": "Vocabulary",
         "intro": "Click on one of the topics below to start learning new words!",
         
-        "contents_title": "Table of Contents",
-        "content_1": "Greetings",
-        "content_2": "Numbers",
-        "content_3": "Introducing yourself"
+        "contents_title": "Table of Contents"
     },
 
     "fr": {
@@ -17,9 +14,6 @@
         "title": "Vocabulaire",
         "intro": "Cliquez sur un sujet ci-dessous pour commencer à apprendre de nouveaux mots !",
 
-        "contents_title": "Table des Matières",
-        "content_1": "Salutations",
-        "content_2": "Nombres",
-        "content_3": "Vous présenter"
+        "contents_title": "Table des Matières"
     }
 }

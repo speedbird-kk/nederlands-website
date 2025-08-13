@@ -104,6 +104,8 @@ function setLanguage(lang) {
             render(quizId, window.quizDataCache[quizId], window.currentLang);
         });
     });
+
+    window.renderTopicList();
 }
 
 
@@ -164,12 +166,12 @@ let topicType = null;
 let topicListPath = null;
 
 // Get href to next topic buttons
-if (window.location.pathname.includes('/topics/vocabulary')) {
+if (window.location.pathname.includes('vocabulary')) {
     topicType = 'vocabulary';
-    topicListPath = '../../data/utils/vocab_topics.json';
-} else if (window.location.pathname.includes('/topics/grammar')) {
+    topicListPath = isTopic ? '../../data/utils/vocab_topics.json' : 'data/utils/vocab_topics.json';
+} else if (window.location.pathname.includes('grammar')) {
     topicType = 'grammar';
-    topicListPath = '../../data/utils/grammar_topics.json';
+    topicListPath = isTopic ? '../../data/utils/grammar_topics.json': 'data/utils/grammar_topics.json';
 }
 
 if (topicType && isTopic) {
@@ -177,8 +179,8 @@ if (topicType && isTopic) {
         .then(response => response.json())
         .then(topicList => {
             const current = page;
-            const index = topicList.indexOf(current);
-            const nextTopic = topicList[index + 1];
+            const index = topicList.findIndex(item => item.ref === current);
+            const nextTopic = topicList[index + 1]?.ref;
 
             if (nextTopic) {
                 const nextBtn = document.getElementById('next_topic_btn');
@@ -187,6 +189,31 @@ if (topicType && isTopic) {
                 document.getElementById('next_topic_wrapper').style.display = 'none';
             }
         });
+}
+
+window.renderTopicList = function() {
+    if (topicType && !isTopic) {
+        fetch(topicListPath)
+            .then(response => response.json())
+            .then(topicList => {
+                const list = document.getElementById('topics_listing');
+                list.innerHTML = '';
+                topicList.forEach(item => {
+                    const li = document.createElement('li');
+                    const a = document.createElement('a');
+                    const translation = document.createElement('span');
+                    const nl = document.createElement('span');
+
+                    a.setAttribute('href', `topics/${topicType}/${item.ref}.html`);
+                    translation.textContent = item[window.currentLang];
+                    nl.textContent = item.nl;
+
+                    a.append(translation, nl);
+                    li.appendChild(a);
+                    list.appendChild(li);
+                });
+            });
+    }
 }
 
 window.hideOverlay = function() {
