@@ -104,6 +104,8 @@ function setLanguage(lang) {
             render(quizId, window.quizDataCache[quizId], window.currentLang);
         });
     });
+
+    window.renderTopicList();
 }
 
 
@@ -187,26 +189,31 @@ if (topicType && isTopic) {
                 document.getElementById('next_topic_wrapper').style.display = 'none';
             }
         });
-} else if (topicType && !isTopic) {
-    fetch(topicListPath)
-        .then(response => response.json())
-        .then(topicList => {
-            const list = document.getElementById('topics_listing');
-            topicList.forEach(item => {
-                const li = document.createElement('li');
-                const a = document.createElement('a');
-                const translation = document.createElement('span');
-                const nl = document.createElement('span');
+}
 
-                a.setAttribute('href', `topics/${topicType}/${item.ref}.html`);
-                translation.textContent = item[window.currentLang];
-                nl.textContent = item.nl;
+window.renderTopicList = function() {
+    if (topicType && !isTopic) {
+        fetch(topicListPath)
+            .then(response => response.json())
+            .then(topicList => {
+                const list = document.getElementById('topics_listing');
+                list.innerHTML = '';
+                topicList.forEach(item => {
+                    const li = document.createElement('li');
+                    const a = document.createElement('a');
+                    const translation = document.createElement('span');
+                    const nl = document.createElement('span');
 
-                a.append(translation, nl);
-                li.appendChild(a);
-                list.appendChild(li);
+                    a.setAttribute('href', `topics/${topicType}/${item.ref}.html`);
+                    translation.textContent = item[window.currentLang];
+                    nl.textContent = item.nl;
+
+                    a.append(translation, nl);
+                    li.appendChild(a);
+                    list.appendChild(li);
+                });
             });
-        });
+    }
 }
 
 window.hideOverlay = function() {

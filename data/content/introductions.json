@@ -16,7 +16,7 @@
         ],
         "intro-answering-lang": [
             "I am...",
-            "My name is...",
+            "I am called...",
             "My name is...",
             "I am... years old",
             "I come from...",
@@ -75,7 +75,7 @@
         "intro-answering-lang": [
             "Je suis...",
             "Je m'appelle...",
-            "Je m'appelle...",
+            "Mon nom est...",
             "J'ai... ans",
             "Je viens de...",
             "J'habite à...",

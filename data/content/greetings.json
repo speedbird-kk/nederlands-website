@@ -84,13 +84,14 @@
             {"hoop": "verb"},
             {"dat": "other"},
             {"het": "noun"},
+            {"snel": "adverb"},
             {"beter": "adjective"},
             {"met": "preposition"},
             {"je": "noun"},
             {"gaat.": "verb"}
         ],
         "ik-hoop-lang": [
-            "I", "hope", "that", "it", "better", "with", "you", "goes."
+            "I", "hope", "that", "it", "soon", "better", "with", "you", "goes."
         ],
 
         "desc_10": "If you are curious about this kind of sentence structure which is different from English, you can check out the ",
@@ -160,7 +161,7 @@
         "desc_9": "ce qui se traduit littéralement par :",
 
         "ik-hoop-lang": [
-            "J'", "espère", "que", "ça", "mieux", "avec", "toi", "va."
+            "J'", "espère", "que", "ça", "bientôt", "mieux", "avec", "toi", "va."
         ],
 
         "desc_10": "Si vous êtes curieux de ce type de structure de phrase, qui est différente du français, vous pouvez consulter la ",

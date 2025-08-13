@@ -3,7 +3,7 @@
         { "text": "Hoi! " },
         { "answers": ["Ik ben", "Ik heet"] },
         { "text": " Julia en ik ben zesentwintig " },
-        { "answers": ["jaar oud"] },
+        { "answers": ["jaar oud", "jaar"] },
         { "text": ". " },
         { "answers": ["Ik kom uit"] },
         { "text": " Nederland. " },
